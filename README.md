@@ -16,3 +16,16 @@ npm run dev
 - Schriften werden beim Build lokal eingebunden (`next/font`), es gibt keine Anfragen an Google beim Seitenaufruf.
 - Inhalt und Aufbau der Startseite folgen dem Mockup v0.5 „WIRKT im Zentrum“.
 - Kein Tracking, keine Cookies.
+
+## Kontaktformular (Resend)
+
+Umgebungsvariablen in Vercel (Production und Preview):
+
+| Variable | Beispiel |
+| --- | --- |
+| `RESEND_API_KEY` | API-Schlüssel aus Resend |
+| `CONTACT_TO` | `sebastian@sebastianfehmer.de` |
+| `CONTACT_FROM` | vorerst `Website <onboarding@resend.dev>`, nach Domain-Verifizierung `Website <kontakt@sebastianfehmer.de>` |
+
+Mit dem Testabsender `onboarding@resend.dev` stellt Resend nur an die E-Mail-Adresse des Resend-Kontos zu.
+Die Formularfunktion läuft in Frankfurt (`fra1`).

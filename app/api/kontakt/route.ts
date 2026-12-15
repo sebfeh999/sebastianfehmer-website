@@ -1,5 +1,8 @@
 import { NextResponse } from 'next/server';
 
+// Formularverarbeitung in Frankfurt (EU) statt im US-Standardstandort
+export const preferredRegion = 'fra1';
+
 // Versand über Resend (https://resend.com). Benötigte Umgebungsvariablen in Vercel:
 //   RESEND_API_KEY   – API-Schlüssel
 //   CONTACT_TO       – Empfänger, z. B. info@sebastianfehmer.de

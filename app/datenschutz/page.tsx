@@ -3,9 +3,9 @@ import { site } from '@/lib/site';
 
 export const metadata: Metadata = { title: 'Datenschutz', robots: { index: false }, alternates: { canonical: '/datenschutz' } };
 
-// ENTWURF auf Basis der bisherigen Datenschutzerklärung (Stand 01.09.2026), angepasst an die neue Technik:
-// Hosting bei Vercel, Kontaktformular über Resend, keine Cookies, kein Google Maps, Schriften lokal.
-// Vor dem Livegang mit dem Datenschutz-Generator abgleichen.
+// Auf Basis der bisherigen Datenschutzerklärung (Stand 01.09.2026), angepasst an die neue Technik:
+// Hosting bei Vercel (Formularfunktion in Frankfurt), Versand über Resend, keine Cookies, kein Google Maps, Schriften lokal.
+// Geprüft am 15.12.2026: Vercel und Resend sind unter dem EU-US Data Privacy Framework zertifiziert; beide DPAs gelten mit dem Konto.
 
 export default function Page() {
   return (
@@ -57,8 +57,9 @@ export default function Page() {
           Abs. 1 lit. f DSGVO; mein berechtigtes Interesse liegt in einem sicheren und zuverlässigen Betrieb.
         </p>
         <p>
-          Mit Vercel besteht ein Vertrag zur Auftragsverarbeitung. Eine Übermittlung in die USA erfolgt auf Grundlage des
-          EU-US Data Privacy Framework bzw. von EU-Standardvertragsklauseln. Weitere Informationen:{' '}
+          Mit Vercel besteht ein Vertrag zur Auftragsverarbeitung. Vercel ist unter dem EU-US Data Privacy Framework
+          zertifiziert; eine Übermittlung in die USA erfolgt auf dieser Grundlage (Art. 45 DSGVO), ergänzend auf Grundlage von
+          EU-Standardvertragsklauseln. Weitere Informationen:{' '}
           <a href="https://vercel.com/legal/privacy-policy" rel="noopener">
             Datenschutzhinweise von Vercel
           </a>
@@ -73,10 +74,19 @@ export default function Page() {
           jederzeit formlos per E-Mail widerrufen.
         </p>
         <p>
-          Für die Zustellung der Formularnachricht an mein Postfach nutze ich den E-Mail-Dienst Resend (USA). Mein Postfach
-          wird bei Microsoft (Microsoft 365) betrieben. Mit beiden Anbietern bestehen Verträge zur Auftragsverarbeitung;
-          Übermittlungen in Drittländer erfolgen auf Grundlage des EU-US Data Privacy Framework bzw. von
-          EU-Standardvertragsklauseln. Ihre Daten werden nicht zu Werbezwecken weitergegeben.
+          Die Formularangaben werden auf einem Server in Frankfurt am Main verarbeitet und über den E-Mail-Dienst Resend
+          (Resend, Inc., USA) an mein Postfach zugestellt. Resend speichert die Nachricht dabei auch in den USA. Mein Postfach
+          wird bei Microsoft (Microsoft 365) betrieben. Mit diesen Anbietern bestehen Verträge zur Auftragsverarbeitung.
+          Resend und Microsoft sind unter dem EU-US Data Privacy Framework zertifiziert; Übermittlungen in die USA erfolgen
+          auf dieser Grundlage, ergänzend auf Grundlage von EU-Standardvertragsklauseln. Weitere Informationen:{' '}
+          <a href="https://resend.com/legal/privacy-policy" rel="noopener">
+            Datenschutzhinweise von Resend
+          </a>
+          . Ihre Daten werden nicht zu Werbezwecken weitergegeben.
+        </p>
+        <p>
+          Die Angabe Ihrer Daten ist freiwillig. Ohne Name, E-Mail-Adresse und Nachricht kann ich Ihre Anfrage jedoch nicht
+          beantworten. Anfragen lösche ich, sobald sie erledigt sind und keine Aufbewahrungspflichten entgegenstehen.
         </p>
         <p>
           Für Coachingverhältnisse gelten zusätzlich meine gesonderten Datenschutzhinweise zum Coaching, die ich Ihnen zu
@@ -107,6 +117,14 @@ export default function Page() {
           <li>Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO),</li>
           <li>Beschwerde bei einer Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO).</li>
         </ul>
+        <p>
+          Zuständige Aufsichtsbehörde ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522
+          Ansbach,{' '}
+          <a href="https://www.lda.bayern.de" rel="noopener">
+            www.lda.bayern.de
+          </a>
+          .
+        </p>
 
         <h2>9. SSL- bzw. TLS-Verschlüsselung</h2>
         <p>
