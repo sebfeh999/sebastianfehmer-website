@@ -5,7 +5,7 @@ import StillDivider from '@/components/StillDivider';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
 import WirktSteps, { type Step } from '@/components/WirktSteps';
-import portrait from '@/public/images/portrait.jpg';
+import banksitzen from '@/public/images/banksitzen.jpg';
 import weg from '@/public/images/weg.jpg';
 import kKlarheit from '@/public/images/karte-klarheit.jpg';
 import kOrientierung from '@/public/images/karte-orientierung.jpg';
@@ -141,7 +141,7 @@ export default function Page() {
       <section className="section about">
         <div className="shell about-grid">
           <div className="portrait-frame">
-            <Image src={portrait} alt="Sebastian Fehmer im Freien, lächelnd" sizes="(max-width: 860px) 90vw, 420px" placeholder="blur" />
+            <Image src={banksitzen} style={{ objectPosition: "50% 0%" }} alt="Sebastian Fehmer sitzt entspannt auf einer Holzbank im Grünen" sizes="(max-width: 860px) 90vw, 420px" placeholder="blur" />
           </div>
           <figure className="testimonial" style={{ textAlign: 'left', margin: 0 }}>
             <blockquote>
