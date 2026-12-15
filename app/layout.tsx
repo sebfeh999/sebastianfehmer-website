@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     template: '%s | Sebastian Fehmer Coaching',
   },
   description:
-    'Coaching und Sparring für Menschen und Führungskräfte in Veränderung. Mit WIRKT, ruhig, strukturiert und auf Augenhöhe. In Isen und online.',
+    'Coaching und Sparring für Menschen und Führungskräfte in Veränderung: ruhig, strukturiert und auf Augenhöhe. In Isen und online.',
   manifest: '/site.webmanifest',
   openGraph: { type: 'website', locale: 'de_DE', siteName: site.name },
 };

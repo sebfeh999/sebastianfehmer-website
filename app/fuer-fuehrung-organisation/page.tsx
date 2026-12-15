@@ -1,0 +1,133 @@
+import type { Metadata } from 'next';
+import Image from 'next/image';
+import Link from 'next/link';
+import PageHero from '@/components/PageHero';
+import ContactCta from '@/components/ContactCta';
+import WirktSteps, { type Step } from '@/components/WirktSteps';
+import gespraech from '@/public/images/gespraech-augenhoehe.jpg';
+import team from '@/public/images/teamnetzwerk.jpg';
+
+export const metadata: Metadata = {
+  title: 'Führungssparring und Organisationsentwicklung',
+  description:
+    'Vertrauliches Führungssparring und Organisations-Check: Klarheit und Handlungsfähigkeit in komplexen Führungs- und Organisationssituationen, mit 30 Jahren eigener Führungs- und Organisationspraxis.',
+  alternates: { canonical: '/fuer-fuehrung-organisation' },
+};
+
+const processSteps: Step[] = [
+  ['1', 'Lage klären', 'Beobachtungen, Perspektiven und Spannungen zusammenführen.'],
+  ['2', 'Orientierung entwickeln', 'Prioritäten, Rollen und Handlungsmöglichkeiten bestimmen.'],
+  ['3', 'Nächsten Schritt gestalten', 'Umsetzung beginnen und Wirkung gemeinsam auswerten.'],
+];
+
+export default function Page() {
+  return (
+    <>
+      <PageHero
+        eyebrow="Für Führung & Organisation"
+        title={
+          <>
+            Klarheit und Handlungsfähigkeit<span>in komplexen Situationen.</span>
+          </>
+        }
+        lead="Wenn Rollen, Entscheidungen, Zusammenarbeit oder Veränderung einen unabhängigen Blick von außen brauchen, verbinde ich vertrauliches Sparring mit strukturierter Wirkungsanalyse und klarer Umsetzung."
+        copy="Ein klar abgegrenzter Einstieg – vertraulich, praxisnah und auf Augenhöhe. Ein strukturierter Blick schafft Orientierung, ohne die Antwort vorwegzunehmen."
+        image={gespraech}
+        imageAlt="Zwei Personen in einem ruhigen, vertraulichen Gespräch an einem Tisch"
+        primary={{ href: '/kontakt?anliegen=fuehrung', label: 'Vorgespräch vereinbaren' }}
+        secondary={{ href: '#angebote', label: 'Angebote ansehen' }}
+      />
+
+      <section className="section situations" id="angebote">
+        <div className="shell">
+          <div className="section-head">
+            <p className="eyebrow">Zwei Einstiege</p>
+            <h2>Konkret beginnen, gezielt vertiefen.</h2>
+          </div>
+          <div className="offer-grid">
+            <article className="offer-card">
+              <span className="offer-meta">Einzelsparring · 60–90 Min.</span>
+              <h3>Führungssparring</h3>
+              <q>Eine konkrete Führungssituation beschäftigt mich.</q>
+              <p>Eine konkrete Situation einordnen, die eigene Rolle schärfen, Optionen prüfen und das nächste Gespräch oder die nächste Entscheidung gezielt vorbereiten.</p>
+              <ul>
+                <li>Situation einordnen</li>
+                <li>Rolle schärfen</li>
+                <li>Handlungsfähig werden</li>
+              </ul>
+              <Link className="text-link" href="/kontakt?anliegen=fuehrungssparring">
+                Führungssparring anfragen
+              </Link>
+            </article>
+            <article className="offer-card">
+              <div className="offer-image">
+                <Image src={team} alt="" sizes="(max-width: 860px) 92vw, 560px" placeholder="blur" />
+              </div>
+              <span className="offer-meta">Lagebild · 0,5–1 Tag</span>
+              <h3>Organisations-Check</h3>
+              <q>Wir wissen, dass etwas nicht mehr richtig trägt.</q>
+              <p>Ein kompaktes Lagebild: Wo entstehen Reibung, Unklarheit oder Wirkungslücken? Welche Ebene ist betroffen, und was sollte zuerst bearbeitet werden?</p>
+              <Link className="text-link" href="/kontakt?anliegen=organisations-check">
+                Organisations-Check besprechen
+              </Link>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="section wirkt-section">
+        <div className="shell wirkt-grid">
+          <div className="wirkt-intro">
+            <p className="eyebrow">So läuft die Zusammenarbeit</p>
+            <h2>Von der Wahrnehmung zum stimmigen nächsten Schritt.</h2>
+            <p className="copy">
+              Wir führen Beobachtungen, Perspektiven und Spannungen zusammen, klären relevante Handlungsmöglichkeiten und
+              gestalten einen nächsten Schritt, dessen Wirkung sich im weiteren Verlauf überprüfen lässt.
+            </p>
+            <Link className="text-link" href="/arbeitsweise">
+              Mehr zu meiner Arbeitsweise
+            </Link>
+          </div>
+          <WirktSteps steps={processSteps} />
+        </div>
+      </section>
+
+      <section className="section dark-section">
+        <div className="shell">
+          <div className="section-head">
+            <p className="eyebrow">Warum ich</p>
+            <h2>Eigene Führungserfahrung statt allgemeiner Methodenbehauptung.</h2>
+            <p className="copy">
+              30 Jahre in Organisationen, davon 9 Jahre als Vice President Kundendienst mit rund 250 Mitarbeitenden weltweit und
+              Ergebnisverantwortung.
+            </p>
+          </div>
+          <div className="trust-grid">
+            <article className="trust-card">
+              <h3>Aus der Praxis</h3>
+              <p>
+                Ich habe selbst geführt, Reorganisationen gestaltet und wirtschaftliche Verantwortung getragen. Dadurch kenne
+                ich den Unterschied zwischen einer theoretisch guten Idee und einer Lösung, die unter realen Bedingungen tragen
+                muss.
+              </p>
+            </article>
+            <article className="trust-card">
+              <h3>Analytisch, systemisch, umsetzungsbezogen</h3>
+              <p>
+                Mein Physikstudium schärft den Blick für komplexe Zusammenhänge. Meine Führungspraxis, Change-Erfahrung und
+                systemische Ausbildung helfen, Menschen, Beziehungen und Strukturen gemeinsam zu betrachten.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <ContactCta
+        title="Vertrauliches Vorgespräch"
+        text="In einem kostenfreien, vertraulichen Vorgespräch klären wir Anlass, Beteiligte, Ziel und einen sinnvollen Rahmen."
+        note="Leistungsumfang, Format und Honorar vereinbaren wir transparent nach dem Vorgespräch. Sie erhalten vor Beginn ein Angebot."
+        button="Vorgespräch vereinbaren"
+      />
+    </>
+  );
+}

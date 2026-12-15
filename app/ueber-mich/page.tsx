@@ -1,0 +1,121 @@
+import type { Metadata } from 'next';
+import Image from 'next/image';
+import PageHero from '@/components/PageHero';
+import ContactCta from '@/components/ContactCta';
+import torbogen from '@/public/images/torbogen.jpg';
+import raum from '@/public/images/coachingraum.jpg';
+
+export const metadata: Metadata = {
+  title: 'Über mich – Coach mit Führungs- und Veränderungserfahrung',
+  description:
+    'Sebastian Fehmer: Diplom-Physiker, 30 Jahre Organisationspraxis, zuletzt 9 Jahre Vice President bei Bosch, systemisch ausgebildeter Coach und Hypnose-Coach.',
+  alternates: { canonical: '/ueber-mich' },
+};
+
+const facts = [
+  ['Rund 30 Jahre', 'Erfahrung in Organisationen'],
+  ['Führung', 'Verantwortung für Menschen und Bereiche'],
+  ['Veränderung', 'Reorganisation und Entwicklung'],
+  ['Praxisnähe', 'analytisch, systemisch und umsetzungsbezogen'],
+];
+
+const career: { when: string; title: string; text: string; gold?: boolean }[] = [
+  { when: 'Heute', title: 'Coach und Organisationsentwickler', text: 'Sebastian Fehmer Coaching in Isen und online – für Menschen, Führungskräfte und Organisationen.', gold: true },
+  { when: 'Bosch · 9 Jahre', title: 'Vice President Kundendienst', text: 'Rund 250 Mitarbeitende weltweit, Ergebnisverantwortung (P&L).' },
+  { when: 'Bosch · 3 Jahre', title: 'Reorganisationsprojekte und Abteilungsleitung', text: 'Im Bereich Kundendienst.' },
+  { when: 'Bosch · 11 Jahre', title: 'Fachreferent und Gruppenleiter', text: 'Qualitätsmanagement für Hard- und Softwareentwicklung.' },
+  { when: 'Accenture · 6 Jahre', title: 'IT-Beratung', text: '' },
+  { when: 'Studium', title: 'Diplom-Physiker', text: '' },
+];
+
+const qualifications = [
+  ['Systemisch-therapeutische Ausbildung (2006–2008)', 'Zwei Jahre bei Mechthild Felkel: Einzel- und Gruppenarbeit, Aufstellungsarbeit, Reflexion und Supervision. Seitdem rund 20 Jahre Anwendungserfahrung.'],
+  ['Hypnose-Coach (2024)', 'Ausbildung bei Franziska Wegmann (Nöbauer).'],
+  ['Führung und Management', 'Bosch MDP-Führungskräftecurriculum, weiterführende Managementprogramme, Change Management und Führungsmethoden.'],
+  ['Methoden', 'Projektmanagement, Strategie und Qualitätsmethoden wie Six Sigma.'],
+];
+
+export default function Page() {
+  return (
+    <>
+      <PageHero
+        eyebrow="Über mich"
+        title={
+          <>
+            Klar in der Sache.<span>Menschlich im Kontakt.</span>
+          </>
+        }
+        lead="Ich kenne Veränderung nicht nur aus der Perspektive des Coaches. Über viele Jahre habe ich in Organisationen gearbeitet, geführt, Reorganisationen gestaltet und wirtschaftliche Verantwortung getragen."
+        copy="Zugleich beschäftige ich mich seit langem mit persönlicher Entwicklung und systemischen Zusammenhängen. Diese Erfahrungswelten verbinde ich heute: strategisches Denken und menschliche Einsicht, Struktur und Intuition, Klarheit und Empathie."
+        image={torbogen}
+        imagePortrait
+        imageAlt="Sebastian Fehmer geht durch einen hellen Torbogen, dahinter Wald"
+        primary={{ href: '/kontakt', label: 'Erstgespräch anfragen' }}
+        secondary={{ href: '/arbeitsweise', label: 'Meine Arbeitsweise' }}
+      />
+
+      <section className="section-sm situations">
+        <div className="shell">
+          <div className="fact-grid fact-grid-4">
+            {facts.map(([t, d]) => (
+              <div className="fact" key={t}>
+                <strong>{t}</strong>
+                <span>{d}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section about">
+        <div className="shell split">
+          <div>
+            <p className="eyebrow">Werdegang</p>
+            <h2>Beide Seiten der Veränderung.</h2>
+            <p className="copy">
+              Ich habe Veränderung gestaltet und selbst erlebt: als Berater, als Führungskraft mit Ergebnisverantwortung und als
+              Mensch in eigenen Entwicklungsprozessen. Diese Erfahrung bringe ich heute in die Begleitung ein.
+            </p>
+            <div className="keywords">
+              <span>Authentisch</span>
+              <span>Ruhig</span>
+              <span>Empathisch</span>
+              <span>Verhandlungssicheres Englisch</span>
+            </div>
+          </div>
+          <div className="timeline">
+            {career.map((c) => (
+              <div className={`timeline-item${c.gold ? ' is-gold' : ''}`} key={c.title}>
+                <span className="when">{c.when}</span>
+                <h3>{c.title}</h3>
+                {c.text && <p>{c.text}</p>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section wirkt-section">
+        <div className="shell about-grid">
+          <div className="portrait-frame">
+            <Image src={raum} alt="Sebastian Fehmer in seinem Coachingraum" sizes="(max-width: 860px) 90vw, 420px" placeholder="blur" />
+          </div>
+          <div>
+            <p className="eyebrow">Qualifikation als Coach</p>
+            <h2>Methodisch fundiert, in der Praxis erprobt.</h2>
+            <ul className="qual-list">
+              {qualifications.map(([t, d]) => (
+                <li key={t}>
+                  <strong>{t}</strong>
+                  {d}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <ContactCta />
+    </>
+  );
+}

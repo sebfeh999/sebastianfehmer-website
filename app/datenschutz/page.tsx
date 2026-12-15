@@ -1,0 +1,125 @@
+import type { Metadata } from 'next';
+import { site } from '@/lib/site';
+
+export const metadata: Metadata = { title: 'Datenschutz', robots: { index: false }, alternates: { canonical: '/datenschutz' } };
+
+// ENTWURF auf Basis der bisherigen Datenschutzerklärung (Stand 01.09.2026), angepasst an die neue Technik:
+// Hosting bei Vercel, Kontaktformular über Resend, keine Cookies, kein Google Maps, Schriften lokal.
+// Vor dem Livegang mit dem Datenschutz-Generator abgleichen.
+
+export default function Page() {
+  return (
+    <section className="section">
+      <div className="shell legal">
+        <h1>Datenschutzerklärung</h1>
+        <p>
+          Diese Datenschutzerklärung informiert Sie über Art, Umfang und Zweck der Verarbeitung personenbezogener Daten im
+          Rahmen meines Internetauftritts. {site.name} legt großen Wert auf den Schutz Ihrer Daten.
+        </p>
+
+        <h2>1. Verantwortlicher</h2>
+        <p>
+          {site.name}
+          <br />
+          Sebastian Fehmer
+          <br />
+          {site.street}
+          <br />
+          {site.city}
+          <br />
+          Deutschland
+          <br />
+          E-Mail: <a href={`mailto:${site.email}`}>{site.email}</a>
+          <br />
+          Telefon: {site.phoneDisplay}
+        </p>
+
+        <h2>2. Zwecke der Verarbeitung</h2>
+        <ul>
+          <li>Bearbeitung Ihrer Anfragen, die Sie über das Kontaktformular, per E-Mail oder Telefon an mich richten.</li>
+          <li>Bereitstellung, Sicherheit und Stabilität dieser Website.</li>
+          <li>Erfüllung rechtlicher Verpflichtungen.</li>
+        </ul>
+
+        <h2>3. Rechtsgrundlagen</h2>
+        <ul>
+          <li>Einwilligung: Art. 6 Abs. 1 lit. a DSGVO.</li>
+          <li>Vertrag oder vorvertragliche Maßnahmen: Art. 6 Abs. 1 lit. b DSGVO.</li>
+          <li>Rechtliche Verpflichtung: Art. 6 Abs. 1 lit. c DSGVO.</li>
+          <li>Berechtigte Interessen: Art. 6 Abs. 1 lit. f DSGVO.</li>
+        </ul>
+
+        <h2>4. Hosting und Server-Logfiles</h2>
+        <p>
+          Diese Website wird bei Vercel Inc. (USA) gehostet. Beim Aufruf der Website verarbeitet Vercel technisch notwendige
+          Daten, insbesondere IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite, Referrer sowie Browser und
+          Betriebssystem. Diese Daten dienen der Auslieferung, Sicherheit und Stabilität der Website. Rechtsgrundlage ist Art. 6
+          Abs. 1 lit. f DSGVO; mein berechtigtes Interesse liegt in einem sicheren und zuverlässigen Betrieb.
+        </p>
+        <p>
+          Mit Vercel besteht ein Vertrag zur Auftragsverarbeitung. Eine Übermittlung in die USA erfolgt auf Grundlage des
+          EU-US Data Privacy Framework bzw. von EU-Standardvertragsklauseln. Weitere Informationen:{' '}
+          <a href="https://vercel.com/legal/privacy-policy" rel="noopener">
+            Datenschutzhinweise von Vercel
+          </a>
+          .
+        </p>
+
+        <h2>5. Kontaktformular und E-Mail</h2>
+        <p>
+          Wenn Sie mir über das Kontaktformular schreiben, verarbeite ich Ihre Angaben (Name, E-Mail-Adresse, Nachricht sowie
+          freiwillig Telefonnummer und Organisation), um Ihre Anfrage zu bearbeiten. Rechtsgrundlage ist Ihre Einwilligung (Art.
+          6 Abs. 1 lit. a DSGVO) bzw. die Anbahnung eines Vertrags (Art. 6 Abs. 1 lit. b DSGVO). Sie können Ihre Einwilligung
+          jederzeit formlos per E-Mail widerrufen.
+        </p>
+        <p>
+          Für die Zustellung der Formularnachricht an mein Postfach nutze ich den E-Mail-Dienst Resend (USA). Mein Postfach
+          wird bei Microsoft (Microsoft 365) betrieben. Mit beiden Anbietern bestehen Verträge zur Auftragsverarbeitung;
+          Übermittlungen in Drittländer erfolgen auf Grundlage des EU-US Data Privacy Framework bzw. von
+          EU-Standardvertragsklauseln. Ihre Daten werden nicht zu Werbezwecken weitergegeben.
+        </p>
+        <p>
+          Für Coachingverhältnisse gelten zusätzlich meine gesonderten Datenschutzhinweise zum Coaching, die ich Ihnen zu
+          Beginn einer Zusammenarbeit aushändige.
+        </p>
+
+        <h2>6. Cookies, Tracking und Schriften</h2>
+        <p>
+          Diese Website setzt keine Cookies und verwendet keine Tracking- oder Analysewerkzeuge. Die verwendeten Schriften
+          werden von meinem eigenen Server ausgeliefert; beim Aufruf der Website findet keine Verbindung zu Google oder
+          anderen Schriftanbietern statt.
+        </p>
+
+        <h2>7. Speicherdauer</h2>
+        <p>
+          Ich speichere personenbezogene Daten nur so lange, wie es für die genannten Zwecke erforderlich ist oder gesetzliche
+          Aufbewahrungsfristen (z. B. aus Handelsgesetzbuch oder Abgabenordnung) es vorsehen. Danach werden die Daten gelöscht.
+        </p>
+
+        <h2>8. Ihre Rechte</h2>
+        <p>Sie haben das Recht auf</p>
+        <ul>
+          <li>Auskunft über Ihre von mir verarbeiteten Daten (Art. 15 DSGVO),</li>
+          <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO),</li>
+          <li>Löschung (Art. 17 DSGVO) und Einschränkung der Verarbeitung (Art. 18 DSGVO),</li>
+          <li>Datenübertragbarkeit (Art. 20 DSGVO),</li>
+          <li>Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21 DSGVO),</li>
+          <li>Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO),</li>
+          <li>Beschwerde bei einer Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO).</li>
+        </ul>
+
+        <h2>9. SSL- bzw. TLS-Verschlüsselung</h2>
+        <p>
+          Diese Website nutzt aus Sicherheitsgründen eine TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie an
+          „https://“ und dem Schloss-Symbol in der Adresszeile Ihres Browsers.
+        </p>
+
+        <h2>10. Aktualität</h2>
+        <p>
+          Stand dieser Datenschutzerklärung: Dezember 2026. Durch die Weiterentwicklung der Website oder geänderte Vorgaben kann
+          eine Anpassung notwendig werden. Die jeweils aktuelle Fassung finden Sie unter {site.url}/datenschutz.
+        </p>
+      </div>
+    </section>
+  );
+}

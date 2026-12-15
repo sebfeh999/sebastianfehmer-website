@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import WirktOrbit from '@/components/WirktOrbit';
 import portrait from '@/public/images/portrait.jpg';
+import raum from '@/public/images/coachingraum.jpg';
 
 const situations = [
   ['Ich möchte verstehen, worum es bei mir eigentlich geht.', 'Persönliche oder berufliche Klärung, wenn das Wesentliche noch unscharf ist.'],
@@ -10,12 +10,10 @@ const situations = [
   ['Viele Symptome sind sichtbar – aber noch kein gemeinsames Lagebild.', 'Zusammenhänge, Wirkbedingungen und erste Hebel gemeinsam sichtbar machen.'],
 ];
 
-const steps = [
-  ['W', 'Wahrnehmen', 'Was ist tatsächlich zu beobachten – noch bevor wir es erklären oder bewerten?'],
-  ['I', 'Identifizieren', 'Welche Muster, Bedingungen, Beziehungen und Spannungen prägen die Situation?'],
-  ['R', 'Reflektieren', 'Welche Perspektiven und Wirkungshypothesen sind plausibel? Was ist wesentlich?'],
-  ['K', 'Konzipieren', 'Welcher Hebel und welcher nächste Schritt passen zur Situation und zur gewünschten Veränderung?'],
-  ['T', 'Testen & Lernen', 'Was verändert sich tatsächlich? Was behalten, justieren oder betrachten wir neu?'],
+const process = [
+  ['1', 'Lage klären', 'Beobachtungen, Perspektiven und Spannungen zusammenführen – in Ruhe und ohne vorschnelle Bewertung.'],
+  ['2', 'Orientierung entwickeln', 'Prioritäten, Rollen und Handlungsmöglichkeiten bestimmen.'],
+  ['3', 'Nächsten Schritt gestalten', 'Umsetzung beginnen und die Wirkung gemeinsam auswerten.'],
 ];
 
 const principles = [
@@ -66,12 +64,8 @@ export default function Home() {
               <span>Umsetzungsnah</span>
             </div>
           </div>
-          <div className="orbit-card">
-            <WirktOrbit />
-            <div className="orbit-note">
-              <strong>WIRKT verbindet.</strong> Ein gemeinsamer Prozesskern – mit passender Sprache, Tiefe und Form für das
-              jeweilige Anliegen.
-            </div>
+          <div className="hero-image is-portrait">
+            <Image src={portrait} alt="Sebastian Fehmer im Freien, lächelnd" sizes="(max-width: 860px) 92vw, 460px" priority placeholder="blur" />
           </div>
         </div>
       </section>
@@ -119,28 +113,28 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section wirkt-section" id="wirkt">
+      <section className="section wirkt-section">
         <div className="shell wirkt-grid">
           <div className="wirkt-intro">
-            <p className="eyebrow">Gemeinsame Arbeitslogik</p>
-            <h2>WIRKT: vom Wahrnehmen zum lernenden Handeln.</h2>
+            <p className="eyebrow">So läuft die Zusammenarbeit</p>
+            <h2>Von der Wahrnehmung zum stimmigen nächsten Schritt.</h2>
             <p className="copy">
-              WIRKT ist die übergreifende Arbeitslogik meiner Begleitung. Sie hilft, Beobachtungen von Deutungen zu trennen,
-              relevante Wirkbedingungen zu erkennen und einen nächsten Schritt so zu gestalten, dass seine Wirkung
-              überprüfbar wird.
+              Wir schauen zunächst genau auf die Situation, unterscheiden Beobachtungen von vorschnellen Erklärungen und
+              entwickeln daraus einen passenden nächsten Schritt. Anschließend prüfen wir gemeinsam, was sich tatsächlich
+              verändert.
             </p>
             <div className="insight-card">
-              <strong>Nicht die schnellste Lösung steht im Mittelpunkt.</strong> Wir suchen einen stimmigen, überprüfbaren
-              Entwicklungsweg – auf der Ebene, auf der Veränderung tatsächlich ansetzen kann.
+              <strong>Der Einstieg ist überschaubar.</strong> Ein kostenfreies Erstgespräch klärt, worum es geht und ob eine
+              Zusammenarbeit sinnvoll ist. Erst dann entscheiden wir über das passende Format.
             </div>
             <div className="button-row">
               <Link className="button button-secondary" href="/arbeitsweise">
-                WIRKT näher kennenlernen
+                Mehr zu meiner Arbeitsweise
               </Link>
             </div>
           </div>
           <div className="step-list">
-            {steps.map(([l, t, d]) => (
+            {process.map(([l, t, d]) => (
               <div className="step-card" key={l}>
                 <span className="step-letter">{l}</span>
                 <div>
@@ -202,8 +196,8 @@ export default function Home() {
         <div className="shell about-grid">
           <div className="portrait-frame">
             <Image
-              src={portrait}
-              alt="Sebastian Fehmer im Freien, lächelnd"
+              src={raum}
+              alt="Sebastian Fehmer in seinem Coachingraum"
               sizes="(max-width: 860px) 90vw, 420px"
               placeholder="blur"
             />
