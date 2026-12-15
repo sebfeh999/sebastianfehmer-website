@@ -3,7 +3,7 @@ export type FaqItem = { q: string; a: string };
 export const faqItems: FaqItem[] = [
   {
     q: 'Was kostet ein Coaching?',
-    a: 'Das Erstgespräch ist kostenfrei und unverbindlich. Einzelcoaching für Privatpersonen kostet ab 80 € pro Stunde inkl. MwSt. Für Führungskräfte und Organisationen erstelle ich ein Angebot nach Umfang und Format. Den genauen Betrag kennen Sie immer, bevor Sie sich entscheiden.',
+    a: 'Das Erstgespräch ist kostenfrei und unverbindlich. Einzelcoaching für Privatpersonen kostet ab 95 € pro Stunde inkl. MwSt. Für Führungskräfte und Organisationen erstelle ich ein Angebot nach Umfang und Format. Den genauen Betrag kennen Sie immer, bevor Sie sich entscheiden.',
   },
   {
     q: 'Findet das Coaching online oder vor Ort statt?',
