@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import portrait from '@/public/images/portrait.jpg';
 import StillBackground from '@/components/StillBackground';
+import steinturm from '@/public/images/steinturm.jpg';
 import Faq from '@/components/Faq';
 
 const situations = [
@@ -46,10 +47,13 @@ export default function Home() {
               Ich begleite Menschen in persönlichen und beruflichen Veränderungen und Führungskräfte, wenn Entscheidungen,
               Rollen oder Zusammenarbeit komplex geworden sind.
             </p>
-            <p className="copy">
-              Ruhig, strukturiert und auf Augenhöhe. Mit 30 Jahren Erfahrung aus Organisationen, davon 9 Jahre als Vice
-              President mit weltweiter Verantwortung.
-            </p>
+            <Link className="hero-signature" href="/ueber-mich">
+              <Image src={portrait} alt="" width={64} height={64} sizes="64px" />
+              <span>
+                <strong>Sebastian Fehmer</strong>
+                Systemischer Coach · Diplom-Physiker · 9 Jahre Vice President bei Bosch
+              </span>
+            </Link>
             <div className="button-row">
               <Link className="button button-primary" href="/kontakt">
                 Erstgespräch anfragen
@@ -231,7 +235,7 @@ export default function Home() {
       </section>
 
       <section className="quote-section quote-still">
-        <StillBackground />
+        <StillBackground image={steinturm} position="30% 70%" />
         <div className="shell">
           <p className="quote">Nicht die schnelle Antwort steht im Mittelpunkt, sondern ein genaueres gemeinsames Hinschauen.</p>
         </div>
@@ -239,7 +243,8 @@ export default function Home() {
 
       <Faq />
 
-      <section className="contact-section">
+      <section className="contact-section is-still">
+        <StillBackground />
         <div className="shell contact-inner">
           <p className="eyebrow">Kontakt</p>
           <h2>Was ist Ihr nächster sinnvoller Schritt?</h2>

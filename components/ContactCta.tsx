@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import StillBackground from '@/components/StillBackground';
 
 type Props = {
   title?: string;
@@ -16,7 +17,8 @@ export default function ContactCta({
   secondary,
 }: Props) {
   return (
-    <section className="contact-section">
+    <section className="contact-section is-still">
+      <StillBackground />
       <div className="shell contact-inner">
         <p className="eyebrow">Kontakt</p>
         <h2>{title}</h2>
@@ -27,7 +29,7 @@ export default function ContactCta({
             {button}
           </Link>
           {secondary && (
-            <Link className="button button-secondary" href={secondary.href}>
+            <Link className="button button-ghost" href={secondary.href}>
               {secondary.label}
             </Link>
           )}

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 const next = [
-  ['1', 'Ich melde mich persönlich', 'Ich lese Ihre Nachricht selbst und antworte Ihnen zeitnah, per E-Mail oder telefonisch, wie es Ihnen lieber ist.'],
+  ['1', 'Ich melde mich persönlich', 'Ich lese Ihre Nachricht selbst und antworte Ihnen innerhalb von zwei Werktagen, per E-Mail oder telefonisch, wie es Ihnen lieber ist.'],
   ['2', 'Kostenfreies Erstgespräch', 'Telefonisch oder per Video klären wir, worum es geht und was Sie gerade brauchen.'],
   ['3', 'Sie entscheiden in Ruhe', 'Passt es, schlage ich Ihnen Format, Umfang und Honorar vor. Passt es nicht, ist das völlig in Ordnung.'],
 ];

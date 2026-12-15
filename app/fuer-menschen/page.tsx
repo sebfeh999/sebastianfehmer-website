@@ -4,8 +4,8 @@ import Link from 'next/link';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
 import WirktSteps, { type Step } from '@/components/WirktSteps';
-import wasser from '@/public/images/wassertropfen.jpg';
-import steinturm from '@/public/images/steinturm.jpg';
+import portrait from '@/public/images/portrait.jpg';
+import steinturm from '@/public/images/steinturm-gespiegelt.jpg';
 
 export const metadata: Metadata = {
   title: 'Coaching für persönliche und berufliche Orientierung',
@@ -33,6 +33,8 @@ export default function Page() {
         lead="Wenn Sie spüren, dass etwas nicht mehr passt, eine Entscheidung ansteht oder Sie sich neu orientieren möchten, schaffen wir zunächst ein klares Bild Ihrer Situation."
         copy="Daraus entwickeln wir eine Richtung und den nächsten Schritt, der zu Ihnen passt. Nicht jede Situation braucht gleich einen langen Prozess: Wir beginnen mit einem überschaubaren Format und entscheiden dann gemeinsam, ob und welche weitere Begleitung sinnvoll ist."
         image={steinturm}
+        still
+        stillPosition="70% 70%"
         imageAlt="Gestapelte Steine am Wasser im Abendlicht"
         primary={{ href: '/kontakt', label: 'Erstgespräch anfragen' }}
         secondary={{ href: '#angebote', label: 'Angebote ansehen' }}
@@ -126,8 +128,8 @@ export default function Page() {
 
       <section className="section about">
         <div className="shell about-grid">
-          <div className="portrait-frame" style={{ aspectRatio: '4 / 3' }}>
-            <Image src={wasser} alt="Wassertropfen fällt in einen stillen See im Abendlicht" sizes="(max-width: 860px) 90vw, 420px" placeholder="blur" />
+          <div className="portrait-frame">
+            <Image src={portrait} alt="Sebastian Fehmer im Freien, lächelnd" sizes="(max-width: 860px) 90vw, 420px" placeholder="blur" />
           </div>
           <figure className="testimonial" style={{ textAlign: 'left', margin: 0 }}>
             <blockquote>
