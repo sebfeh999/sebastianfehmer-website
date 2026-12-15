@@ -5,7 +5,7 @@ import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
 import torbogen from '@/public/images/torbogen.jpg';
 import raum from '@/public/images/coachingraum.jpg';
-import eiche from '@/public/images/eiche.jpg';
+import buchenbogen from '@/public/images/buchenbogen.jpg';
 
 export const metadata: Metadata = {
   title: 'Über mich – Coach mit Führungs- und Veränderungserfahrung',
@@ -51,7 +51,7 @@ export default function Page() {
         image={torbogen}
         imagePortrait
         still
-        stillImage={eiche}
+        stillImage={buchenbogen}
         stillPosition="70% 50%"
         imageAlt="Sebastian Fehmer geht durch einen hellen Torbogen, dahinter Wald"
         primary={{ href: '/kontakt', label: 'Erstgespräch anfragen' }}

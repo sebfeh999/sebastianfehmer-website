@@ -21,10 +21,10 @@ export const metadata: Metadata = {
 };
 
 const processSteps: Step[] = [
-  ['1', 'Lage klären', 'Beobachtungen, Perspektiven und Spannungen zusammenführen.'],
-  ['2', 'Orientierung entwickeln', 'Prioritäten, Rollen und Handlungsmöglichkeiten bestimmen.'],
-  ['3', 'Nächsten Schritt gestalten', 'Umsetzung beginnen und Wirkung gemeinsam auswerten.'],
-];
+  ['1', 'Kostenfreies Erstgespräch', 'Telefonisch oder per Video: Worum geht es, und was brauchen Sie gerade?'],
+  ['2', 'Passendes Format wählen', 'Ein Klarheitsgespräch für einen ersten klaren Blick oder der Orientierungsprozess mit drei Terminen.'],
+  ['3', 'Gespräche in Isen oder online', 'In Ihrem Tempo, mit Raum zwischen den Terminen, um Neues auszuprobieren.'],
+]
 
 export default function Page() {
   return (
@@ -93,11 +93,11 @@ export default function Page() {
       <section className="section wirkt-section">
         <div className="shell wirkt-grid">
           <div className="wirkt-intro">
-            <p className="eyebrow">So läuft die Begleitung</p>
-            <h2>Erst genau hinschauen, dann den Weg festlegen.</h2>
+            <p className="eyebrow">So beginnt die Begleitung</p>
+            <h2>Vom ersten Gespräch zum passenden Format.</h2>
             <p className="copy">
-              Wir bleiben nicht bei der erstbesten Erklärung stehen, sondern suchen einen Schritt, der zu Ihnen passt und
-              wirklich trägt.
+              Sie müssen vorab nichts festlegen. Wir beginnen mit einem Gespräch und entscheiden dann gemeinsam, was Ihnen
+              jetzt hilft.
             </p>
             <Link className="text-link" href="/arbeitsweise">
               Mehr zu meiner Arbeitsweise

@@ -19,10 +19,11 @@ export const metadata: Metadata = {
 };
 
 const processSteps: Step[] = [
-  ['1', 'Lage klären', 'Beobachtungen, Perspektiven und Spannungen zusammenführen.'],
-  ['2', 'Orientierung entwickeln', 'Prioritäten, Rollen und Handlungsmöglichkeiten bestimmen.'],
-  ['3', 'Nächsten Schritt gestalten', 'Umsetzung beginnen und Wirkung gemeinsam auswerten.'],
-];
+  ['1', 'Vertrauliches Vorgespräch', 'Anliegen, Beteiligte und Rahmen klären – unverbindlich und kostenfrei.'],
+  ['2', 'Angebot und Auftrag', 'Format, Umfang und Honorar schriftlich festhalten: Sparring, Organisations-Check oder eine Kombination.'],
+  ['3', 'Sparring oder Check', 'Gespräche mit Ihnen oder den Beteiligten, vertraulich und mit klarem Fokus.'],
+  ['4', 'Ergebnis und nächste Schritte', 'Ein verständliches Lagebild und konkrete Empfehlungen, was zuerst angegangen werden sollte.'],
+]
 
 export default function Page() {
   return (
@@ -87,11 +88,11 @@ export default function Page() {
       <section className="section wirkt-section">
         <div className="shell wirkt-grid">
           <div className="wirkt-intro">
-            <p className="eyebrow">So läuft die Zusammenarbeit</p>
-            <h2>Von der Wahrnehmung zum stimmigen nächsten Schritt.</h2>
+            <p className="eyebrow">So läuft ein Auftrag</p>
+            <h2>Vom vertraulichen Vorgespräch zum klaren Ergebnis.</h2>
             <p className="copy">
-              Wir führen Beobachtungen, Perspektiven und Spannungen zusammen, klären relevante Handlungsmöglichkeiten und
-              gestalten einen nächsten Schritt, dessen Wirkung sich im weiteren Verlauf überprüfen lässt.
+              Jeder Auftrag beginnt mit einem Gespräch auf Augenhöhe. Umfang und Format richten sich nach Ihrer Situation,
+              nicht nach einem Standardpaket.
             </p>
             <Link className="text-link" href="/arbeitsweise">
               Mehr zu meiner Arbeitsweise

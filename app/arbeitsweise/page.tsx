@@ -25,13 +25,6 @@ const methods = [
   ['Hypnose-Coaching', 'Den Zugang zu inneren Bildern, Ressourcen und neuen Perspektiven unterstützen.'],
 ];
 
-const principles = [
-  ['Diagnose vor Methode', 'Wir klären, was tatsächlich geschieht, bevor ein vertrautes Werkzeug zum Einsatz kommt.'],
-  ['Hypothesen statt Gewissheit', 'Deutungen bleiben prüfbar; bei Unsicherheit betrachten wir alternative Erklärungen.'],
-  ['Passende Tiefe', 'Eine tiefere Intervention ist nicht automatisch besser. Wir setzen dort an, wo es für Ihre Situation hilft.'],
-  ['Lernende Schritte', 'Ein nächster Schritt soll Entwicklung ermöglichen und zugleich zeigen, ob unsere Annahme trägt.'],
-];
-
 export default function Page() {
   return (
     <>
@@ -92,24 +85,6 @@ export default function Page() {
             </div>
           </div>
           <WirktSteps />
-        </div>
-      </section>
-
-      <section className="section principles">
-        <div className="shell">
-          <div className="intro">
-            <p className="eyebrow">Vier Leitprinzipien</p>
-            <h2>Strukturiert arbeiten, ohne vorschnell zu vereinfachen.</h2>
-          </div>
-          <div className="principle-grid">
-            {principles.map(([t, d], i) => (
-              <article className="principle-card" key={t}>
-                <em>{String(i + 1).padStart(2, '0')}</em>
-                <h3>{t}</h3>
-                <p>{d}</p>
-              </article>
-            ))}
-          </div>
         </div>
       </section>
 
