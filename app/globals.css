@@ -867,7 +867,7 @@ a.contact-way:hover { border-color: var(--green-900); }
 .hero h1::after { content: ""; display: block; width: 92px; height: 3px; margin-top: 26px; border-radius: 3px; background: var(--gold-500); }
 .text-link { text-decoration-color: var(--gold-500); }
 .brand img { height: 68px; }
-@media (max-width: 860px) { .brand img { height: 50px; } }
+@media (max-width: 860px) { .brand img { height: 51px; } }
 
 .faq-section { background: var(--paper); border-top: 1px solid var(--line); }
 .faq-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(36px, 6vw, 90px); align-items: start; }
@@ -986,7 +986,7 @@ a.contact-way:hover { border-color: var(--green-900); }
 :root { --header: 104px; }
 .brand picture { display: block; }
 .brand img { height: 84px; width: auto; }
-@media (max-width: 860px) { :root { --header: 72px; } .brand img { height: 50px; } }
+@media (max-width: 860px) { :root { --header: 72px; } .brand img { height: 51px; } }
 @media (max-width: 860px) { .main-nav { background: var(--off-white); box-shadow: 0 18px 30px rgba(46,55,54,.12); } }
 
 /* Bildfenster zwischen Abschnitten */
