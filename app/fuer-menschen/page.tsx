@@ -7,6 +7,11 @@ import ContactCta from '@/components/ContactCta';
 import WirktSteps, { type Step } from '@/components/WirktSteps';
 import portrait from '@/public/images/portrait.jpg';
 import weg from '@/public/images/weg.jpg';
+import kKlarheit from '@/public/images/karte-klarheit.jpg';
+import kOrientierung from '@/public/images/karte-orientierung.jpg';
+import kGespraech from '@/public/images/karte-gespraech.jpg';
+import kAufstellung from '@/public/images/karte-aufstellung.jpg';
+import kHypnose from '@/public/images/karte-hypnose.jpg';
 
 export const metadata: Metadata = {
   title: 'Coaching für persönliche und berufliche Orientierung',
@@ -48,6 +53,7 @@ export default function Page() {
           </div>
           <div className="offer-grid">
             <article className="offer-card">
+              <div className="card-img"><Image src={kKlarheit} alt="Wassertropfen über ruhiger Wasseroberfläche im Abendlicht" sizes="(max-width: 860px) 92vw, 560px" placeholder="blur" /></div>
               <span className="offer-meta">Einzelgespräch · 60–90 Min.</span>
               <h3>Klarheitsgespräch</h3>
               <q>Ich möchte erst einmal verstehen, worum es bei mir eigentlich geht.</q>
@@ -62,6 +68,7 @@ export default function Page() {
               </Link>
             </article>
             <article className="offer-card">
+              <div className="card-img"><Image src={kOrientierung} alt="Trittsteine im stillen Wasser, die zu einem Steinturm führen" sizes="(max-width: 860px) 92vw, 560px" placeholder="blur" /></div>
               <span className="offer-meta">3 Gespräche · je 60–90 Min.</span>
               <h3>Orientierungsprozess</h3>
               <q>Ich weiß, dass sich etwas verändern soll, und möchte eine tragfähige Richtung entwickeln.</q>
@@ -113,14 +120,17 @@ export default function Page() {
           </div>
           <div className="method-grid">
             <article className="method-card">
+              <div className="card-img"><Image src={kGespraech} alt="Zwei Sessel in einem hellen, ruhigen Raum" sizes="(max-width: 860px) 92vw, 560px" placeholder="blur" /></div>
               <h3>Gespräch und Reflexion</h3>
               <p>Oft entsteht Klarheit bereits im sorgfältig geführten Gespräch – durch strukturierende Fragen, Perspektivwechsel und das gemeinsame Sortieren Ihrer Situation.</p>
             </article>
             <article className="method-card">
+              <div className="card-img"><Image src={kAufstellung} alt="Steine in geharktem Sand, verbunden durch Kreise" sizes="(max-width: 860px) 92vw, 560px" placeholder="blur" /></div>
               <h3>Aufstellungsarbeit</h3>
               <p>Aufstellungsarbeit kann Beziehungen, Rollen und Dynamiken sichtbar machen und neue Perspektiven auf ein Anliegen eröffnen.</p>
             </article>
             <article className="method-card">
+              <div className="card-img"><Image src={kHypnose} alt="Sonnenlicht scheint durch helles Laub" sizes="(max-width: 860px) 92vw, 560px" placeholder="blur" /></div>
               <h3>Hypnose-Coaching</h3>
               <p>Hypnose-Coaching kann den Zugang zu inneren Bildern, Ressourcen und neuen Perspektiven unterstützen.</p>
             </article>

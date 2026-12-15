@@ -996,3 +996,6 @@ a.contact-way:hover { border-color: var(--green-900); }
 .inline-photo img { width: 100%; height: auto; }
 .inline-photo.is-wide { margin-top: 40px; aspect-ratio: 21 / 9; }
 .inline-photo.is-wide img { height: 100%; object-fit: cover; }
+.card-img { overflow: hidden; border-radius: 14px; aspect-ratio: 16 / 9; margin-bottom: 4px; background: var(--sage-100); }
+.card-img img { width: 100%; height: 100%; object-fit: cover; }
+.method-card .card-img { margin-bottom: 16px; }
