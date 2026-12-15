@@ -4,6 +4,7 @@ import StillBackground from '@/components/StillBackground';
 import steinturm from '@/public/images/steinturm.jpg';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
+import mandala from '@/public/images/mandala.jpg';
 import WirktSteps from '@/components/WirktSteps';
 import WirktOrbit from '@/components/WirktOrbit';
 import kreis from '@/public/images/gespraechskreis.jpg';
@@ -121,18 +122,21 @@ export default function Page() {
 
       <section className="section-sm situations">
         <div className="shell">
-          <div className="mandala-card">
+          <div className="mandala-card has-image">
+            <div className="mandala-img">
+              <Image src={mandala} alt="Resonanz-Mandala in Gold- und Grüntönen mit leuchtendem Zentrum" sizes="(max-width: 860px) 70vw, 300px" placeholder="blur" />
+            </div>
             <div>
               <span className="badge">Mein neuestes Projekt</span>
               <h2>Ein Anliegen. Eine eigene Bildsprache.</h2>
-              <p className="copy" style={{ margin: 0 }}>
+              <p className="copy">
                 Manches lässt sich nicht nur in Worte fassen. Ein Resonanz-Mandala übersetzt ein persönliches Anliegen in Farbe,
                 Form und Licht – und lässt Raum für die eigene Betrachtung.
               </p>
+              <a className="button button-primary" href="https://mandala.sebastianfehmer.de" rel="noopener">
+                Mehr erfahren
+              </a>
             </div>
-            <a className="button button-secondary" href="https://mandala.sebastianfehmer.de" rel="noopener">
-              Mehr erfahren
-            </a>
           </div>
         </div>
       </section>

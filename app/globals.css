@@ -1040,3 +1040,12 @@ a.contact-way:hover { border-color: var(--green-900); }
 }
 .hero-still.has-photo .hero-image { box-shadow: 0 24px 60px rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.18); }
 @media (max-width: 860px) { .hero-still.has-photo .hero-image { margin-top: 36px; max-width: 420px; } }
+/* Mandala-Karte mit Bildanker */
+.mandala-card.has-image { gap: clamp(30px, 5vw, 64px); background: var(--deep-green); border-color: transparent; color: white; overflow: hidden; }
+.mandala-card.has-image h2 { color: white; }
+.mandala-card.has-image .copy { color: rgba(255,255,255,.82); margin: 0 0 26px; }
+.mandala-card.has-image .button-primary { background: var(--gold-500); border-color: var(--gold-500); color: var(--anthracite); }
+.mandala-img { aspect-ratio: 1; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 1px rgba(225,155,30,.45), 0 0 60px rgba(225,155,30,.22); }
+.mandala-img img { width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 861px) { .mandala-card.has-image { grid-template-columns: minmax(200px, 300px) 1fr; } }
+@media (max-width: 860px) { .mandala-card.has-image { text-align: center; } .mandala-img { max-width: 260px; margin-inline: auto; } }
