@@ -5,6 +5,7 @@ import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
 import torbogen from '@/public/images/torbogen.jpg';
 import raum from '@/public/images/coachingraum.jpg';
+import eiche from '@/public/images/eiche.jpg';
 
 export const metadata: Metadata = {
   title: 'Über mich – Coach mit Führungs- und Veränderungserfahrung',
@@ -47,9 +48,11 @@ export default function Page() {
           </>
         }
         lead="Ich kenne Veränderung nicht nur aus der Perspektive des Coaches. Über viele Jahre habe ich in Organisationen gearbeitet, geführt, Reorganisationen gestaltet und wirtschaftliche Verantwortung getragen."
-        copy="Zugleich beschäftige ich mich seit langem mit persönlicher Entwicklung und systemischen Zusammenhängen. Diese Erfahrungswelten verbinde ich heute: strategisches Denken und menschliche Einsicht, Struktur und Intuition, Klarheit und Empathie."
         image={torbogen}
         imagePortrait
+        still
+        stillImage={eiche}
+        stillPosition="70% 50%"
         imageAlt="Sebastian Fehmer geht durch einen hellen Torbogen, dahinter Wald"
         primary={{ href: '/kontakt', label: 'Erstgespräch anfragen' }}
         secondary={{ href: '/arbeitsweise', label: 'Meine Arbeitsweise' }}
@@ -123,7 +126,7 @@ export default function Page() {
       <StillDivider />
 
       <section className="section wirkt-section">
-        <div className="shell about-grid">
+        <div className="shell about-grid is-bottom">
           <div className="portrait-frame">
             <Image src={raum} alt="Sebastian Fehmer in seinem Coachingraum" sizes="(max-width: 860px) 90vw, 420px" placeholder="blur" />
           </div>

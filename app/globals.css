@@ -1020,3 +1020,23 @@ a.contact-way:hover { border-color: var(--green-900); }
   .faq-grid > :first-child { position: sticky; top: calc(var(--header) + 40px); }
 }
 .why-grid { align-items: center; }
+
+/* ---------- Runde 5: Feinheiten ---------- */
+.principles-foot { max-width: 760px; margin: 44px auto 0; display: grid; justify-items: center; gap: 22px; }
+.principles-foot p { margin: 0; color: var(--ink-soft); font-size: 15.5px; line-height: 1.7; }
+.principles-foot strong { color: var(--ink); }
+.about-grid.is-bottom .fact-grid { margin-bottom: 0; }
+.about-grid.is-bottom > :last-child > :last-child { margin-bottom: 0; }
+@media (min-width: 861px) { .about-grid.is-bottom { align-items: end; } }
+/* Methoden: letzte Reihe mittig */
+.method-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+.method-grid > * { flex: 0 1 calc((100% - 32px) / 3); }
+@media (max-width: 860px) { .method-grid > * { flex-basis: 100%; } }
+/* Über mich: ruhendes Naturbild mit gerahmtem echtem Foto */
+@media (min-width: 861px) {
+  .hero-still.has-photo .hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: clamp(40px, 6vw, 90px); }
+  .hero-still.has-photo .still-bg-img { left: 0; -webkit-mask-image: none; mask-image: none; }
+  .hero.hero-still.has-photo::before { background: linear-gradient(90deg, rgba(46,55,54,.88) 0%, rgba(46,55,54,.70) 50%, rgba(46,55,54,.35) 100%); }
+}
+.hero-still.has-photo .hero-image { box-shadow: 0 24px 60px rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.18); }
+@media (max-width: 860px) { .hero-still.has-photo .hero-image { margin-top: 36px; max-width: 420px; } }

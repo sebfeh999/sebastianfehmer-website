@@ -13,12 +13,6 @@ const situations = [
   ['Viele Symptome sind sichtbar – aber noch kein gemeinsames Lagebild.', 'Zusammenhänge, Wirkbedingungen und erste Hebel gemeinsam sichtbar machen.'],
 ];
 
-const process = [
-  ['1', 'Lage klären', 'Beobachtungen, Perspektiven und Spannungen zusammenführen – in Ruhe und ohne vorschnelle Bewertung.'],
-  ['2', 'Orientierung entwickeln', 'Prioritäten, Rollen und Handlungsmöglichkeiten bestimmen.'],
-  ['3', 'Nächsten Schritt gestalten', 'Umsetzung beginnen und die Wirkung gemeinsam auswerten.'],
-];
-
 const principles = [
   ['Erst verstehen', 'Wir unterscheiden Beobachtung, Interpretation und Hypothese, bevor wir handeln.'],
   ['Passend ansetzen', 'Symptom und Ursache können auf unterschiedlichen Ebenen liegen.'],
@@ -118,42 +112,6 @@ export default function Home() {
 
       <StillDivider />
 
-      <section className="section wirkt-section">
-        <div className="shell wirkt-grid">
-          <div className="wirkt-intro">
-            <p className="eyebrow">So läuft die Zusammenarbeit</p>
-            <h2>Von der Wahrnehmung zum stimmigen nächsten Schritt.</h2>
-            <p className="copy">
-              Wir schauen zunächst genau auf die Situation, unterscheiden Beobachtungen von vorschnellen Erklärungen und
-              entwickeln daraus einen passenden nächsten Schritt. Anschließend prüfen wir gemeinsam, was sich tatsächlich
-              verändert.
-            </p>
-            <div className="button-row">
-              <Link className="button button-secondary" href="/arbeitsweise">
-                Mehr zu meiner Arbeitsweise
-              </Link>
-            </div>
-          </div>
-          <div className="wirkt-side">
-            <div className="step-list">
-              {process.map(([l, t, d]) => (
-                <div className="step-card" key={l}>
-                  <span className="step-letter">{l}</span>
-                  <div>
-                    <strong>{t}</strong>
-                    <span>{d}</span>
-                  </div>
-                </div>
-              ))}
-            </div>
-            <div className="insight-card">
-              <strong>Der Einstieg ist überschaubar.</strong> Ein kostenfreies Erstgespräch klärt, worum es geht und ob eine
-              Zusammenarbeit sinnvoll ist. Erst dann entscheiden wir über das passende Format.
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="section principles">
         <div className="shell">
           <div className="intro">
@@ -169,6 +127,15 @@ export default function Home() {
                 <p>{d}</p>
               </article>
             ))}
+          </div>
+          <div className="principles-foot">
+            <p>
+              <strong>Der Einstieg ist überschaubar.</strong> Ein kostenfreies Erstgespräch klärt, worum es geht und ob eine
+              Zusammenarbeit sinnvoll ist. Erst dann entscheiden wir über das passende Format.
+            </p>
+            <Link className="button button-secondary" href="/arbeitsweise">
+              Mehr zu meiner Arbeitsweise
+            </Link>
           </div>
         </div>
       </section>
@@ -200,7 +167,7 @@ export default function Home() {
       </section>
 
       <section className="section about">
-        <div className="shell about-grid">
+        <div className="shell about-grid is-bottom">
           <div className="portrait-frame">
             <Image
               src={portrait}
@@ -208,9 +175,6 @@ export default function Home() {
               sizes="(max-width: 860px) 90vw, 420px"
               placeholder="blur"
             />
-            <div className="portrait-caption">
-              <strong>Sebastian Fehmer</strong>Klar · persönlich · mit Erfahrung aus Führung und Veränderung
-            </div>
           </div>
           <div className="about-copy">
             <p className="eyebrow">Erfahrung und Haltung</p>
@@ -224,6 +188,9 @@ export default function Home() {
               Wichtig ist mir ein Raum, in dem differenziertes Hinschauen möglich wird – ohne vorschnelle Bewertung, aber mit
               Klarheit darüber, was als Nächstes konkret an der Reihe ist.
             </p>
+            <Link className="text-link" href="/ueber-mich">
+              Mehr über mich
+            </Link>
             <div className="fact-grid">
               {facts.map(([t, d]) => (
                 <div className="fact" key={t}>
@@ -232,9 +199,6 @@ export default function Home() {
                 </div>
               ))}
             </div>
-            <Link className="text-link" href="/ueber-mich">
-              Mehr über mich
-            </Link>
           </div>
         </div>
       </section>
