@@ -951,3 +951,5 @@ a.contact-way:hover { border-color: var(--green-900); }
   .hero-still .still-bg-img img { object-position: 50% 60%; }
   .hero.hero-still::before { background: linear-gradient(90deg, rgba(30,38,37,.55) 0%, rgba(30,38,37,.45) 45%, rgba(30,38,37,.08) 75%, rgba(30,38,37,0) 100%), linear-gradient(0deg, rgba(30,38,37,.45) 0%, rgba(30,38,37,0) 30%); }
 }
+.price-line { margin: 26px 0 0; padding: 18px 22px; border-left: 3px solid var(--gold-500); border-radius: 0 14px 14px 0; background: var(--gold-100); color: var(--ink-soft); font-size: 15.5px; line-height: 1.6; }
+.price-line strong { color: var(--ink); }

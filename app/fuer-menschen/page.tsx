@@ -74,6 +74,10 @@ export default function Page() {
               </Link>
             </article>
           </div>
+          <p className="price-line">
+            <strong>Honorar: ab 80 € pro Stunde inkl. MwSt.</strong> Das Erstgespräch ist kostenfrei. Den genauen Betrag für Ihr Format
+            nenne ich Ihnen vorab.
+          </p>
         </div>
       </section>
 
@@ -138,7 +142,7 @@ export default function Page() {
       <ContactCta
         title="Welcher Einstieg passt zu Ihrer Situation?"
         text="In einem kostenfreien, unverbindlichen Erstgespräch klären wir, ob ein Klarheitsgespräch, ein Orientierungsprozess oder ein anderer Rahmen sinnvoll ist."
-        note="Umfang und Honorar richten sich nach dem gewählten Format. Die Konditionen klären wir transparent vorab."
+        note="Einzelcoaching ab 80 € pro Stunde inkl. MwSt. Den genauen Betrag für Ihr Format nenne ich Ihnen vorab."
       />
     </>
   );
