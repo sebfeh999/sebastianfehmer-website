@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import portrait from '@/public/images/portrait.jpg';
 import raum from '@/public/images/coachingraum.jpg';
+import Faq from '@/components/Faq';
 
 const situations = [
   ['Ich möchte verstehen, worum es bei mir eigentlich geht.', 'Persönliche oder berufliche Klärung, wenn das Wesentliche noch unscharf ist.'],
@@ -36,18 +37,17 @@ export default function Home() {
       <section className="hero">
         <div className="shell hero-grid">
           <div>
-            <p className="eyebrow">Coaching · Führungssparring · Organisationsentwicklung</p>
+            <p className="eyebrow">Coaching & Sparring · in Isen und online</p>
             <h1>
               Klarheit und Orientierung.<span>Für das, was wirkt.</span>
             </h1>
             <p className="lead">
-              Manche Situationen lassen sich nicht mit einer schnellen Antwort lösen. Es braucht einen ruhigen Blick auf das, was
-              tatsächlich geschieht, was die Dynamik aufrechterhält und welcher nächste Schritt wirklich trägt.
+              Ich begleite Menschen in persönlichen und beruflichen Veränderungen und Führungskräfte, wenn Entscheidungen,
+              Rollen oder Zusammenarbeit komplex geworden sind.
             </p>
             <p className="copy">
-              Ich begleite Menschen, Führungskräfte und Organisationen dabei, komplexe Situationen zu sortieren,
-              Zusammenhänge sichtbar zu machen und handlungsfähige nächste Schritte zu entwickeln. Persönlich, strukturiert
-              und auf Augenhöhe – in Isen und online.
+              Ruhig, strukturiert und auf Augenhöhe. Mit 30 Jahren Erfahrung aus Organisationen, davon 9 Jahre als Vice
+              President mit weltweiter Verantwortung.
             </p>
             <div className="button-row">
               <Link className="button button-primary" href="/kontakt">
@@ -237,6 +237,8 @@ export default function Home() {
           <p className="quote">Nicht die schnelle Antwort steht im Mittelpunkt, sondern ein genaueres gemeinsames Hinschauen.</p>
         </div>
       </section>
+
+      <Faq />
 
       <section className="contact-section">
         <div className="shell contact-inner">

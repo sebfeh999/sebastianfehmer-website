@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import ContactForm from '@/components/ContactForm';
 import { site } from '@/lib/site';
+import Faq from '@/components/Faq';
 
 export const metadata: Metadata = {
   title: 'Kontakt und Erstgespräch',
@@ -8,8 +9,15 @@ export const metadata: Metadata = {
   alternates: { canonical: '/kontakt' },
 };
 
+const next = [
+  ['1', 'Ich melde mich persönlich', 'Ich lese Ihre Nachricht selbst und antworte Ihnen zeitnah, per E-Mail oder telefonisch, wie es Ihnen lieber ist.'],
+  ['2', 'Kostenfreies Erstgespräch', 'Telefonisch oder per Video klären wir, worum es geht und was Sie gerade brauchen.'],
+  ['3', 'Sie entscheiden in Ruhe', 'Passt es, schlage ich Ihnen Format, Umfang und Honorar vor. Passt es nicht, ist das völlig in Ordnung.'],
+];
+
 export default function Page() {
   return (
+    <>
     <section className="page-hero">
       <div className="shell contact-grid">
         <div>
@@ -48,5 +56,24 @@ export default function Page() {
         <ContactForm />
       </div>
     </section>
+
+    <section className="section-sm next-steps">
+      <div className="shell">
+        <p className="eyebrow">Was nach Ihrer Anfrage passiert</p>
+        <h2>Drei Schritte, ohne Verpflichtung.</h2>
+        <ol className="next-grid">
+          {next.map(([n, t, d]) => (
+            <li className="next-card" key={n}>
+              <span className="step-letter">{n}</span>
+              <strong>{t}</strong>
+              <p>{d}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <Faq />
+    </>
   );
 }

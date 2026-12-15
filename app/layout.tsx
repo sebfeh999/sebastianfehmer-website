@@ -22,6 +22,33 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { themeColor: '#495A58' };
 
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  '@id': `${site.url}/#business`,
+  name: site.name,
+  url: site.url,
+  image: `${site.url}/opengraph-image.jpg`,
+  logo: `${site.url}/brand/logo-compact.svg`,
+  email: site.email,
+  telephone: '+49 170 4713109',
+  description: 'Coaching und Sparring für Menschen und Führungskräfte in Veränderung. In Isen und online.',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: site.street,
+    postalCode: '84424',
+    addressLocality: 'Isen',
+    addressRegion: 'Bayern',
+    addressCountry: 'DE',
+  },
+  areaServed: [
+    { '@type': 'AdministrativeArea', name: 'Landkreis Erding' },
+    { '@type': 'Country', name: 'Deutschland' },
+  ],
+  founder: { '@type': 'Person', name: 'Sebastian Fehmer', jobTitle: 'Coach' },
+  knowsLanguage: 'de',
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="de" className={`${serif.variable} ${sans.variable}`}>
@@ -32,6 +59,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </body>
     </html>
   );
