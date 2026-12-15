@@ -992,3 +992,7 @@ a.contact-way:hover { border-color: var(--green-900); }
 /* Bildfenster zwischen Abschnitten */
 .still-divider { position: relative; height: clamp(120px, 20vh, 220px); overflow: hidden; background: var(--deep-green); }
 .still-divider::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(46,55,54,.35), rgba(46,55,54,.12) 50%, rgba(46,55,54,.35)); }
+.inline-photo { margin-top: 30px; overflow: hidden; border-radius: 22px; box-shadow: var(--shadow-soft); }
+.inline-photo img { width: 100%; height: auto; }
+.inline-photo.is-wide { margin-top: 40px; aspect-ratio: 21 / 9; }
+.inline-photo.is-wide img { height: 100%; object-fit: cover; }

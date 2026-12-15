@@ -7,6 +7,7 @@ import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
 import WirktSteps, { type Step } from '@/components/WirktSteps';
 import gespraech from '@/public/images/gespraech-augenhoehe.jpg';
+import bruecke from '@/public/images/bruecke.jpg';
 import team from '@/public/images/teamnetzwerk.jpg';
 
 export const metadata: Metadata = {
@@ -33,8 +34,10 @@ export default function Page() {
           </>
         }
         lead="Wenn Rollen, Entscheidungen, Zusammenarbeit oder Veränderung einen unabhängigen Blick von außen brauchen, verbinde ich vertrauliches Sparring mit strukturierter Wirkungsanalyse und klarer Umsetzung."
-        image={gespraech}
-        imageAlt="Zwei Personen in einem ruhigen, vertraulichen Gespräch an einem Tisch"
+        image={bruecke}
+        imageAlt="Holzsteg über einem stillen See im Morgenlicht"
+        still
+        stillPosition="70% 50%"
         primary={{ href: '/kontakt?anliegen=fuehrung', label: 'Vorgespräch vereinbaren' }}
         secondary={{ href: '#angebote', label: 'Angebote ansehen' }}
       />
@@ -88,6 +91,9 @@ export default function Page() {
             <Link className="text-link" href="/arbeitsweise">
               Mehr zu meiner Arbeitsweise
             </Link>
+            <div className="inline-photo">
+              <Image src={gespraech} alt="Sebastian Fehmer im vertraulichen Gespräch an einem Tisch" sizes="(max-width: 860px) 92vw, 460px" placeholder="blur" />
+            </div>
           </div>
           <WirktSteps steps={processSteps} />
         </div>

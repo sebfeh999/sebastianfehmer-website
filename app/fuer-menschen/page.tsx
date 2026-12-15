@@ -6,7 +6,7 @@ import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
 import WirktSteps, { type Step } from '@/components/WirktSteps';
 import portrait from '@/public/images/portrait.jpg';
-import steinturm from '@/public/images/steinturm-gespiegelt.jpg';
+import weg from '@/public/images/weg.jpg';
 
 export const metadata: Metadata = {
   title: 'Coaching für persönliche und berufliche Orientierung',
@@ -32,10 +32,10 @@ export default function Page() {
           </>
         }
         lead="Wenn Sie spüren, dass etwas nicht mehr passt, eine Entscheidung ansteht oder Sie sich neu orientieren möchten, schaffen wir zunächst ein klares Bild Ihrer Situation."
-        image={steinturm}
+        image={weg}
         still
         stillPosition="70% 70%"
-        imageAlt="Gestapelte Steine am Wasser im Abendlicht"
+        imageAlt="Waldweg, der ins Abendlicht führt"
         primary={{ href: '/kontakt', label: 'Erstgespräch anfragen' }}
         secondary={{ href: '#angebote', label: 'Angebote ansehen' }}
       />

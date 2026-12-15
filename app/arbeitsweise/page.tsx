@@ -7,6 +7,7 @@ import ContactCta from '@/components/ContactCta';
 import WirktSteps from '@/components/WirktSteps';
 import WirktOrbit from '@/components/WirktOrbit';
 import kreis from '@/public/images/gespraechskreis.jpg';
+import ebenen from '@/public/images/ebenen.jpg';
 
 export const metadata: Metadata = {
   title: 'Arbeitsweise',
@@ -42,8 +43,10 @@ export default function Page() {
         }
         lead="Je nach Anliegen beziehe ich analytische, systemische, emotionale, körperbezogene und sinnorientierte Perspektiven ein."
         copy="Entscheidend ist nicht, möglichst viele Ebenen zu öffnen, sondern diejenigen, die für Ihre Situation tatsächlich hilfreich sind."
-        image={kreis}
-        imageAlt="Illustration: Menschen im Gespräch, verbunden durch fließende Linien"
+        image={ebenen}
+        imageAlt="Stiller See vor gestaffelten Hügeln im Abendlicht"
+        still
+        stillPosition="60% 50%"
         primary={{ href: '/kontakt', label: 'Anliegen besprechen' }}
         secondary={{ href: '#methoden', label: 'Methodenauswahl' }}
       />
@@ -65,6 +68,9 @@ export default function Page() {
                 <p>{d}</p>
               </article>
             ))}
+          </div>
+          <div className="inline-photo is-wide">
+            <Image src={kreis} alt="Illustration: Menschen im Gespräch, verbunden durch fließende Linien" sizes="(max-width: 860px) 92vw, 1100px" placeholder="blur" />
           </div>
         </div>
       </section>
