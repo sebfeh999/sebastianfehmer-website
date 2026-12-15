@@ -91,11 +91,13 @@ export default function Page() {
             <Link className="text-link" href="/arbeitsweise">
               Mehr zu meiner Arbeitsweise
             </Link>
-            <div className="inline-photo">
-              <Image src={gespraech} alt="Sebastian Fehmer im vertraulichen Gespräch an einem Tisch" sizes="(max-width: 860px) 92vw, 460px" placeholder="blur" />
+          </div>
+          <div className="wirkt-side">
+            <WirktSteps steps={processSteps} />
+            <div className="inline-photo is-band">
+              <Image src={gespraech} alt="Sebastian Fehmer im vertraulichen Gespräch an einem Tisch" sizes="(max-width: 860px) 92vw, 660px" placeholder="blur" />
             </div>
           </div>
-          <WirktSteps steps={processSteps} />
         </div>
       </section>
 

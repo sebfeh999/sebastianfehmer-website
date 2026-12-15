@@ -396,7 +396,7 @@ p { margin: 0 0 1em; }
 }
 .step-card:nth-child(even) .step-letter { background: var(--gold-700); }
 .step-card strong { display: block; margin-bottom: 3px; font: 600 17px/1.25 var(--serif); }
-.step-card span { display: block; color: var(--ink-soft); font-size: 13px; line-height: 1.55; }
+.step-card div > span { display: block; color: var(--ink-soft); font-size: 13px; line-height: 1.55; }
 
 .principles { background: var(--ivory); text-align: center; }
 .principles .intro { max-width: 760px; margin: 0 auto 48px; }
@@ -999,3 +999,24 @@ a.contact-way:hover { border-color: var(--green-900); }
 .card-img { overflow: hidden; border-radius: 14px; aspect-ratio: 16 / 9; margin-bottom: 4px; background: var(--sage-100); }
 .card-img img { width: 100%; height: 100%; object-fit: cover; }
 .method-card .card-img { margin-bottom: 16px; }
+
+/* ---------- Runde 4: ausbalancierte Zweispalter ---------- */
+/* Kürzere Spalte sitzt mittig statt oben bündig; lange Listen bekommen ein mitlaufendes Intro. */
+.wirkt-grid { align-items: center; }
+.wirkt-intro { position: static; }
+.wirkt-side { display: grid; gap: 0; }
+.wirkt-side .insight-card { margin-top: 18px; }
+.inline-photo.is-band { margin-top: 18px; aspect-ratio: 16 / 7; }
+.inline-photo.is-band img { height: 100%; object-fit: cover; object-position: 50% 35%; }
+.logic-grid { align-items: center; }
+.split { align-items: center; }
+@media (min-width: 861px) {
+  .wirkt-grid { grid-template-columns: minmax(300px, .92fr) minmax(0, 1.08fr); }
+  .logic-grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+}
+@media (min-width: 861px) {
+  .split.is-sticky { align-items: start; }
+  .split.is-sticky > :first-child,
+  .faq-grid > :first-child { position: sticky; top: calc(var(--header) + 40px); }
+}
+.why-grid { align-items: center; }

@@ -93,7 +93,7 @@ export default function Page() {
       </section>
 
       <section className="section about">
-        <div className="shell split">
+        <div className="shell split is-sticky">
           <div>
             <p className="eyebrow">Werdegang</p>
             <h2>Beide Seiten der Veränderung.</h2>

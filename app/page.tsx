@@ -128,26 +128,28 @@ export default function Home() {
               entwickeln daraus einen passenden nächsten Schritt. Anschließend prüfen wir gemeinsam, was sich tatsächlich
               verändert.
             </p>
-            <div className="insight-card">
-              <strong>Der Einstieg ist überschaubar.</strong> Ein kostenfreies Erstgespräch klärt, worum es geht und ob eine
-              Zusammenarbeit sinnvoll ist. Erst dann entscheiden wir über das passende Format.
-            </div>
             <div className="button-row">
               <Link className="button button-secondary" href="/arbeitsweise">
                 Mehr zu meiner Arbeitsweise
               </Link>
             </div>
           </div>
-          <div className="step-list">
-            {process.map(([l, t, d]) => (
-              <div className="step-card" key={l}>
-                <span className="step-letter">{l}</span>
-                <div>
-                  <strong>{t}</strong>
-                  <span>{d}</span>
+          <div className="wirkt-side">
+            <div className="step-list">
+              {process.map(([l, t, d]) => (
+                <div className="step-card" key={l}>
+                  <span className="step-letter">{l}</span>
+                  <div>
+                    <strong>{t}</strong>
+                    <span>{d}</span>
+                  </div>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
+            <div className="insight-card">
+              <strong>Der Einstieg ist überschaubar.</strong> Ein kostenfreies Erstgespräch klärt, worum es geht und ob eine
+              Zusammenarbeit sinnvoll ist. Erst dann entscheiden wir über das passende Format.
+            </div>
           </div>
         </div>
       </section>
