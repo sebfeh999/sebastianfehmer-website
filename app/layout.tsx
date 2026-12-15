@@ -29,7 +29,7 @@ const jsonLd = {
   name: site.name,
   url: site.url,
   image: `${site.url}/opengraph-image.jpg`,
-  logo: `${site.url}/brand/logo-compact.svg`,
+  logo: `${site.url}/brand/logo-primary.svg`,
   email: site.email,
   telephone: '+49 170 4713109',
   description: 'Coaching und Sparring für Menschen und Führungskräfte in Veränderung. In Isen und online.',

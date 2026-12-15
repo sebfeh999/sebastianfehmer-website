@@ -21,8 +21,11 @@ export default function Header() {
     <header className="site-header">
       <div className="header-inner">
         <Link className="brand" href="/" aria-label="Sebastian Fehmer Coaching – Startseite">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/logo-compact.svg" alt="Sebastian Fehmer Coaching" width={218} height={50} />
+          <picture>
+            <source media="(max-width: 860px)" srcSet="/brand/logo-compact.svg" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/logo-primary.svg" alt="Sebastian Fehmer Coaching" width={310} height={84} />
+          </picture>
         </Link>
         <button
           className="menu-toggle"
