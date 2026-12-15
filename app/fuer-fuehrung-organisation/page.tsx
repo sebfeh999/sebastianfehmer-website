@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import StillDivider from '@/components/StillDivider';
+import steinturm from '@/public/images/steinturm.jpg';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
 import WirktSteps, { type Step } from '@/components/WirktSteps';
@@ -31,7 +33,6 @@ export default function Page() {
           </>
         }
         lead="Wenn Rollen, Entscheidungen, Zusammenarbeit oder Veränderung einen unabhängigen Blick von außen brauchen, verbinde ich vertrauliches Sparring mit strukturierter Wirkungsanalyse und klarer Umsetzung."
-        copy="Ein klar abgegrenzter Einstieg – vertraulich, praxisnah und auf Augenhöhe. Ein strukturierter Blick schafft Orientierung, ohne die Antwort vorwegzunehmen."
         image={gespraech}
         imageAlt="Zwei Personen in einem ruhigen, vertraulichen Gespräch an einem Tisch"
         primary={{ href: '/kontakt?anliegen=fuehrung', label: 'Vorgespräch vereinbaren' }}
@@ -91,6 +92,8 @@ export default function Page() {
           <WirktSteps steps={processSteps} />
         </div>
       </section>
+
+      <StillDivider image={steinturm} position="30% 70%" />
 
       <section className="section dark-section">
         <div className="shell">

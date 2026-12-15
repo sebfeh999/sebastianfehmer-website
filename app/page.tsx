@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import portrait from '@/public/images/portrait.jpg';
 import StillBackground from '@/components/StillBackground';
+import StillDivider from '@/components/StillDivider';
 import steinturm from '@/public/images/steinturm.jpg';
 import Faq from '@/components/Faq';
 
@@ -114,6 +115,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <StillDivider />
 
       <section className="section wirkt-section">
         <div className="shell wirkt-grid">

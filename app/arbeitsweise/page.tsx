@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import StillBackground from '@/components/StillBackground';
+import steinturm from '@/public/images/steinturm.jpg';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
 import WirktSteps from '@/components/WirktSteps';
@@ -104,7 +106,8 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="quote-section">
+      <section className="quote-section quote-still">
+        <StillBackground image={steinturm} position="30% 70%" />
         <div className="shell">
           <p className="quote">Genau hinschauen. Zusammenhänge verstehen. Veränderung stimmig gestalten.</p>
         </div>

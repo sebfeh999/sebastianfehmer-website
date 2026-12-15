@@ -988,3 +988,7 @@ a.contact-way:hover { border-color: var(--green-900); }
 .brand img { height: 84px; width: auto; }
 @media (max-width: 860px) { :root { --header: 72px; } .brand img { height: 50px; } }
 @media (max-width: 860px) { .main-nav { background: var(--off-white); box-shadow: 0 18px 30px rgba(46,55,54,.12); } }
+
+/* Bildfenster zwischen Abschnitten */
+.still-divider { position: relative; height: clamp(120px, 20vh, 220px); overflow: hidden; background: var(--deep-green); }
+.still-divider::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(46,55,54,.35), rgba(46,55,54,.12) 50%, rgba(46,55,54,.35)); }

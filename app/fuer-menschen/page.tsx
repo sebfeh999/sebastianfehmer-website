@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import StillDivider from '@/components/StillDivider';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
 import WirktSteps, { type Step } from '@/components/WirktSteps';
@@ -31,7 +32,6 @@ export default function Page() {
           </>
         }
         lead="Wenn Sie spüren, dass etwas nicht mehr passt, eine Entscheidung ansteht oder Sie sich neu orientieren möchten, schaffen wir zunächst ein klares Bild Ihrer Situation."
-        copy="Daraus entwickeln wir eine Richtung und den nächsten Schritt, der zu Ihnen passt. Nicht jede Situation braucht gleich einen langen Prozess: Wir beginnen mit einem überschaubaren Format und entscheiden dann gemeinsam, ob und welche weitere Begleitung sinnvoll ist."
         image={steinturm}
         still
         stillPosition="70% 70%"
@@ -99,6 +99,8 @@ export default function Page() {
           <WirktSteps steps={processSteps} />
         </div>
       </section>
+
+      <StillDivider />
 
       <section className="section principles">
         <div className="shell">

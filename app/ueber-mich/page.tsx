@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import StillDivider from '@/components/StillDivider';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
 import torbogen from '@/public/images/torbogen.jpg';
@@ -118,6 +119,8 @@ export default function Page() {
           </div>
         </div>
       </section>
+
+      <StillDivider />
 
       <section className="section wirkt-section">
         <div className="shell about-grid">
