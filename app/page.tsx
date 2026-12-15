@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import portrait from '@/public/images/portrait.jpg';
+import portraitKlein from '@/public/images/portrait-klein.jpg';
 import StillBackground from '@/components/StillBackground';
 import StillDivider from '@/components/StillDivider';
 import steinturm from '@/public/images/steinturm.jpg';
@@ -43,7 +44,7 @@ export default function Home() {
               Rollen oder Zusammenarbeit komplex geworden sind.
             </p>
             <Link className="hero-signature" href="/ueber-mich">
-              <Image src={portrait} alt="" width={64} height={64} sizes="64px" />
+              <Image src={portraitKlein} alt="" width={64} height={64} sizes="64px" />
               <span>
                 <strong>Sebastian Fehmer</strong>
                 Systemischer Coach · Diplom-Physiker · 9 Jahre Vice President bei Bosch
