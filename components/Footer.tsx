@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="shell footer-grid">
         <div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/logo-compact-white.svg" alt="Sebastian Fehmer Coaching" width={200} height={46} />
+          <img src="/brand/logo-primary-white.svg" alt="Sebastian Fehmer Coaching" width={310} height={84} />
           <p className="footer-note">
             Die Angebote unterstützen persönliche Orientierung, Persönlichkeitsentwicklung und Selbstreflexion. Sie ersetzen
             keine medizinische, psychotherapeutische oder heilkundliche Behandlung.

@@ -709,7 +709,7 @@ h3 { font-size: clamp(23px, 2.3vw, 31px); }
 /* Fußzeile */
 .site-footer { padding: 64px 0 28px; background: var(--deep-green); color: rgba(255,255,255,.78); font-size: 14px; }
 .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 48px; }
-.footer-grid img { height: 46px; width: auto; margin-bottom: 18px; }
+.footer-grid img { height: 84px; width: auto; margin-bottom: 18px; }
 .footer-note { max-width: 420px; font-size: 12.5px; line-height: 1.65; color: rgba(255,255,255,.62); }
 .footer-contact, .footer-links { display: grid; gap: 8px; align-content: start; }
 .footer-contact strong, .footer-links strong { color: white; font: 500 19px/1.2 var(--serif); margin-bottom: 6px; }
