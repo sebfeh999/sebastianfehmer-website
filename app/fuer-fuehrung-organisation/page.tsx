@@ -2,13 +2,14 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import StillDivider from '@/components/StillDivider';
-import steinturm from '@/public/images/steinturm.jpg';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
 import WirktSteps, { type Step } from '@/components/WirktSteps';
 import gespraech from '@/public/images/gespraech-augenhoehe.jpg';
 import bruecke from '@/public/images/bruecke.jpg';
-import team from '@/public/images/teamnetzwerk.jpg';
+import kSparring from '@/public/images/karte-sparring.jpg';
+import kOrganisation from '@/public/images/karte-organisation.jpg';
+import flusslauf from '@/public/images/flusslauf.jpg';
 
 export const metadata: Metadata = {
   title: 'Führungssparring und Organisationsentwicklung',
@@ -50,6 +51,7 @@ export default function Page() {
           </div>
           <div className="offer-grid">
             <article className="offer-card">
+              <div className="card-img"><Image src={kSparring} alt="Zwei Flusssteine nebeneinander am Ufer eines stillen Sees im Morgenlicht" sizes="(max-width: 860px) 92vw, 560px" placeholder="blur" /></div>
               <span className="offer-meta">Einzelsparring · 60–90 Min.</span>
               <h3>Führungssparring</h3>
               <q>Eine konkrete Führungssituation beschäftigt mich.</q>
@@ -64,13 +66,16 @@ export default function Page() {
               </Link>
             </article>
             <article className="offer-card">
-              <div className="offer-image">
-                <Image src={team} alt="" sizes="(max-width: 860px) 92vw, 560px" placeholder="blur" />
-              </div>
+              <div className="card-img"><Image src={kOrganisation} alt="Alte Eiche mit weit verzweigten Wurzeln im goldenen Waldlicht" sizes="(max-width: 860px) 92vw, 560px" placeholder="blur" /></div>
               <span className="offer-meta">Lagebild · 0,5–1 Tag</span>
               <h3>Organisations-Check</h3>
               <q>Wir wissen, dass etwas nicht mehr richtig trägt.</q>
               <p>Ein kompaktes Lagebild: Wo entstehen Reibung, Unklarheit oder Wirkungslücken? Welche Ebene ist betroffen, und was sollte zuerst bearbeitet werden?</p>
+              <ul>
+                <li>Reibungen sichtbar machen</li>
+                <li>Betroffene Ebene bestimmen</li>
+                <li>Ersten Hebel festlegen</li>
+              </ul>
               <Link className="text-link" href="/kontakt?anliegen=organisations-check">
                 Organisations-Check besprechen
               </Link>
@@ -101,7 +106,7 @@ export default function Page() {
         </div>
       </section>
 
-      <StillDivider image={steinturm} position="30% 70%" />
+      <StillDivider image={flusslauf} position="50% 55%" />
 
       <section className="section dark-section">
         <div className="shell">
