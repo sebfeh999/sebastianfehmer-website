@@ -32,8 +32,8 @@ export default function Page() {
         }
         lead="Wenn Sie spüren, dass etwas nicht mehr passt, eine Entscheidung ansteht oder Sie sich neu orientieren möchten, schaffen wir zunächst ein klares Bild Ihrer Situation."
         copy="Daraus entwickeln wir eine Richtung und den nächsten Schritt, der zu Ihnen passt. Nicht jede Situation braucht gleich einen langen Prozess: Wir beginnen mit einem überschaubaren Format und entscheiden dann gemeinsam, ob und welche weitere Begleitung sinnvoll ist."
-        image={wasser}
-        imageAlt="Ein Wassertropfen fällt auf eine ruhige Wasseroberfläche im Morgenlicht"
+        image={steinturm}
+        imageAlt="Gestapelte Steine am Wasser im Abendlicht"
         primary={{ href: '/kontakt', label: 'Erstgespräch anfragen' }}
         secondary={{ href: '#angebote', label: 'Angebote ansehen' }}
       />
@@ -123,7 +123,7 @@ export default function Page() {
       <section className="section about">
         <div className="shell about-grid">
           <div className="portrait-frame" style={{ aspectRatio: '4 / 3' }}>
-            <Image src={steinturm} alt="Gestapelte Steine am Wasser im Abendlicht" sizes="(max-width: 860px) 90vw, 420px" placeholder="blur" />
+            <Image src={wasser} alt="Wassertropfen fällt in einen stillen See im Abendlicht" sizes="(max-width: 860px) 90vw, 420px" placeholder="blur" />
           </div>
           <figure className="testimonial" style={{ textAlign: 'left', margin: 0 }}>
             <blockquote>

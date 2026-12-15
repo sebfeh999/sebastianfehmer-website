@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import portrait from '@/public/images/portrait.jpg';
-import raum from '@/public/images/coachingraum.jpg';
+import StillBackground from '@/components/StillBackground';
 import Faq from '@/components/Faq';
 
 const situations = [
@@ -34,7 +34,8 @@ const facts = [
 export default function Home() {
   return (
     <>
-      <section className="hero">
+      <section className="hero hero-still">
+        <StillBackground priority />
         <div className="shell hero-grid">
           <div>
             <p className="eyebrow">Coaching & Sparring · in Isen und online</p>
@@ -53,7 +54,7 @@ export default function Home() {
               <Link className="button button-primary" href="/kontakt">
                 Erstgespräch anfragen
               </Link>
-              <Link className="button button-secondary" href="/arbeitsweise">
+              <Link className="button button-ghost" href="/arbeitsweise">
                 Wie ich arbeite
               </Link>
             </div>
@@ -63,9 +64,6 @@ export default function Home() {
               <span>Strukturiert</span>
               <span>Umsetzungsnah</span>
             </div>
-          </div>
-          <div className="hero-image is-portrait">
-            <Image src={portrait} alt="Sebastian Fehmer im Freien, lächelnd" sizes="(max-width: 860px) 92vw, 460px" priority placeholder="blur" />
           </div>
         </div>
       </section>
@@ -196,8 +194,8 @@ export default function Home() {
         <div className="shell about-grid">
           <div className="portrait-frame">
             <Image
-              src={raum}
-              alt="Sebastian Fehmer in seinem Coachingraum"
+              src={portrait}
+              alt="Sebastian Fehmer im Freien, lächelnd"
               sizes="(max-width: 860px) 90vw, 420px"
               placeholder="blur"
             />
@@ -232,7 +230,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="quote-section">
+      <section className="quote-section quote-still">
+        <StillBackground />
         <div className="shell">
           <p className="quote">Nicht die schnelle Antwort steht im Mittelpunkt, sondern ein genaueres gemeinsames Hinschauen.</p>
         </div>

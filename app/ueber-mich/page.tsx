@@ -67,6 +67,30 @@ export default function Page() {
         </div>
       </section>
 
+      <section className="section why-section">
+        <div className="shell why-grid">
+          <div>
+            <p className="eyebrow">Warum ich Coach bin</p>
+            <h2>Vom Lösen komplexer Probleme zur Begleitung von Menschen.</h2>
+          </div>
+          <div>
+            <p className="lead">
+              Mein Weg begann in Naturwissenschaft und Technik: Physik, Digitalisierung und die Frage, wie sich komplexe
+              Probleme mit guten Methoden lösen lassen.
+            </p>
+            <p className="copy">
+              In meinen Führungsaufgaben habe ich dann entdeckt, wie viel Freude mir die Arbeit mit Menschen macht.
+              Kommunikation und Empathie wurden zu meinen wichtigsten Werkzeugen, in kooperativer Führung ebenso wie im
+              Coaching. Vertieft habe ich diese Erfahrung in rund 20 Jahren Aufstellungsarbeit.
+            </p>
+            <p className="copy">
+              Heute stelle ich in den Mittelpunkt, was ich als besonders sinnstiftend erlebe: Menschen zu begleiten, wenn es
+              darauf ankommt.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className="section about">
         <div className="shell split">
           <div>
