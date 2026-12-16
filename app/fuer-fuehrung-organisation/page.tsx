@@ -113,7 +113,7 @@ export default function Page() {
         <div className="shell">
           <div className="section-head">
             <p className="eyebrow">Warum ich</p>
-            <h2>Eigene Führungserfahrung statt allgemeiner Methodenbehauptung.</h2>
+            <h2>Führungserfahrung aus erster Hand.</h2>
             <p className="copy">
               30 Jahre in Organisationen, davon 9 Jahre als Vice President Kundendienst mit rund 250 Mitarbeitenden weltweit und
               Ergebnisverantwortung.
