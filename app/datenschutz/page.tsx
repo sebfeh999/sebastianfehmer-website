@@ -5,6 +5,7 @@ export const metadata: Metadata = { title: 'Datenschutz', robots: { index: false
 
 // Auf Basis der bisherigen Datenschutzerklärung (Stand 01.09.2026), angepasst an die neue Technik:
 // Hosting bei Vercel (Formularfunktion in Frankfurt), Versand über Resend, keine Cookies, kein Google Maps, Schriften lokal.
+// Seit 16.12.2026: Vercel Web Analytics (cookielos, Tages-Hash, nur aggregierte Daten) laut vercel.com/docs/analytics/privacy-policy.
 // Geprüft am 15.12.2026: Vercel und Resend sind unter dem EU-US Data Privacy Framework zertifiziert; beide DPAs gelten mit dem Konto.
 
 export default function Page() {
@@ -38,6 +39,7 @@ export default function Page() {
         <ul>
           <li>Bearbeitung Ihrer Anfragen, die Sie über das Kontaktformular, per E-Mail oder Telefon an mich richten.</li>
           <li>Bereitstellung, Sicherheit und Stabilität dieser Website.</li>
+          <li>Anonyme, zusammengefasste Besuchsstatistik zur Verbesserung dieser Website.</li>
           <li>Erfüllung rechtlicher Verpflichtungen.</li>
         </ul>
 
@@ -93,11 +95,28 @@ export default function Page() {
           Beginn einer Zusammenarbeit aushändige.
         </p>
 
-        <h2>6. Cookies, Tracking und Schriften</h2>
+        <h2>6. Cookies, Besuchsstatistik und Schriften</h2>
         <p>
-          Diese Website setzt keine Cookies und verwendet keine Tracking- oder Analysewerkzeuge. Die verwendeten Schriften
-          werden von meinem eigenen Server ausgeliefert; beim Aufruf der Website findet keine Verbindung zu Google oder
-          anderen Schriftanbietern statt.
+          Diese Website setzt keine Cookies und verwendet keine Werbe- oder Trackingdienste, die Sie über verschiedene Websites
+          hinweg verfolgen.
+        </p>
+        <p>
+          Um zu verstehen, welche Inhalte gelesen werden, nutze ich Vercel Web Analytics, einen Statistikdienst meines
+          Hosters Vercel. Dabei werden je Seitenaufruf nur folgende Angaben erfasst: Zeitpunkt, aufgerufene Seite, Referrer
+          (die Seite, von der Sie kommen), ungefährer Standort (Land, Region, Stadt), Gerätetyp, Betriebssystem und Browser.
+          Es werden keine Cookies gesetzt und keine Daten auf Ihrem Gerät gespeichert. Um Besuche zählen zu können, bildet
+          Vercel aus der Anfrage einen Hashwert, der nach 24 Stunden verworfen wird; Ihre IP-Adresse wird dafür nicht
+          gespeichert. Ich sehe nur zusammengefasste Zahlen und kann daraus keine einzelnen Personen erkennen. Rechtsgrundlage
+          ist Art. 6 Abs. 1 lit. f DSGVO; mein berechtigtes Interesse liegt darin, die Website anhand anonymer Nutzungszahlen
+          zu verbessern. Für die Übermittlung an Vercel gelten die Angaben unter Abschnitt 4. Weitere Informationen:{' '}
+          <a href="https://vercel.com/docs/analytics/privacy-policy" rel="noopener">
+            Datenschutz bei Vercel Web Analytics
+          </a>
+          .
+        </p>
+        <p>
+          Die verwendeten Schriften werden von meinem eigenen Server ausgeliefert; beim Aufruf der Website findet keine
+          Verbindung zu Google oder anderen Schriftanbietern statt.
         </p>
 
         <h2>7. Speicherdauer</h2>
