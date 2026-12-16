@@ -44,9 +44,13 @@ export default function Page() {
                 {site.street}, {site.city}
               </strong>
               <p className="muted" style={{ margin: '4px 0 0', fontSize: 14 }}>
-                Termine online oder nach Vereinbarung vor Ort in Isen.
+                Termine online oder nach Vereinbarung vor Ort in Isen, auf Deutsch oder Englisch.
+              </p>
+              <p className="muted" lang="en" style={{ margin: '2px 0 0', fontSize: 14 }}>
+                Coaching in English is available. Just write to me in English.
               </p>
             </div>
+
           </div>
           <p className="muted" style={{ marginTop: 24, fontSize: 13 }}>
             Die Angebote dienen der persönlichen Orientierung, Persönlichkeitsentwicklung und Selbstreflexion. Sie ersetzen

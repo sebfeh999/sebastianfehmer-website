@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import Link from 'next/link';
 import StillDivider from '@/components/StillDivider';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
@@ -108,7 +109,7 @@ export default function Page() {
               <span>Authentisch</span>
               <span>Ruhig</span>
               <span>Empathisch</span>
-              <span>Verhandlungssicheres Englisch</span>
+              <span>Coaching auch auf Englisch</span>
             </div>
           </div>
           <div className="timeline">
@@ -141,6 +142,28 @@ export default function Page() {
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="section why-section" id="english" lang="en">
+        <div className="shell why-grid">
+          <div>
+            <p className="eyebrow">In English</p>
+            <h2>Coaching in English.</h2>
+          </div>
+          <div>
+            <p className="lead">
+              I also offer coaching and leadership sparring in English, online or in person in Isen, east of Munich.
+            </p>
+            <p className="copy">
+              With a background in physics, around 30 years in organisations and nine years as Vice President at Bosch with
+              about 250 employees worldwide, I am used to working in English and in international teams. Feel free to write to
+              me in English. The first conversation is free of charge and without obligation.
+            </p>
+            <Link className="text-link" href="/kontakt">
+              Get in touch
+            </Link>
           </div>
         </div>
       </section>

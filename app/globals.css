@@ -1049,3 +1049,6 @@ a.contact-way:hover { border-color: var(--green-900); }
 .mandala-img img { width: 100%; height: 100%; object-fit: cover; }
 @media (min-width: 861px) { .mandala-card.has-image { grid-template-columns: minmax(200px, 300px) 1fr; } }
 @media (max-width: 860px) { .mandala-card.has-image { text-align: center; } .mandala-img { max-width: 260px; margin-inline: auto; } }
+
+/* Kontakt: Formular mittig zur längeren Textspalte */
+@media (min-width: 861px) { .contact-grid { align-items: center; } }
