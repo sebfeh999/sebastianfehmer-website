@@ -1049,3 +1049,10 @@ a.contact-way:hover { border-color: var(--green-900); }
 .mandala-img img { width: 100%; height: 100%; object-fit: cover; }
 @media (min-width: 861px) { .mandala-card.has-image { grid-template-columns: minmax(200px, 300px) 1fr; } }
 @media (max-width: 860px) { .mandala-card.has-image { text-align: center; } .mandala-img { max-width: 260px; margin-inline: auto; } }
+
+/* Coaching in English (Über mich) */
+.english-section { background: var(--ivory); border-top: 1px solid var(--line); }
+.english-card { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(36px, 6vw, 90px); align-items: center; }
+.english-card h2 { margin-bottom: 0; }
+.english-card .copy:first-child { margin-top: 0; }
+@media (max-width: 860px) { .english-card { grid-template-columns: 1fr; gap: 18px; } }

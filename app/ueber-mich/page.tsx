@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import Link from 'next/link';
 import StillDivider from '@/components/StillDivider';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
@@ -10,7 +11,7 @@ import buchenbogen from '@/public/images/buchenbogen.jpg';
 export const metadata: Metadata = {
   title: 'Über mich – Coach mit Führungs- und Veränderungserfahrung',
   description:
-    'Sebastian Fehmer: Diplom-Physiker, 30 Jahre Organisationspraxis, zuletzt 9 Jahre Vice President bei Bosch, systemisch ausgebildeter Coach und Hypnose-Coach.',
+    'Sebastian Fehmer: Diplom-Physiker, 30 Jahre Organisationspraxis, zuletzt 9 Jahre Vice President bei Bosch, systemisch ausgebildeter Coach und Hypnose-Coach. Coaching auch auf Englisch.',
   alternates: { canonical: '/ueber-mich' },
 };
 
@@ -141,6 +142,26 @@ export default function Page() {
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="section-sm english-section" lang="en" aria-labelledby="english-title">
+        <div className="shell english-card">
+          <div>
+            <p className="eyebrow">Auch auf Englisch</p>
+            <h2 id="english-title">Coaching in English.</h2>
+          </div>
+          <div>
+            <p className="copy">
+              I also offer coaching in English. For many years I worked in international settings, most recently leading a
+              global customer service organisation with around 250 people across several countries. If English is the language
+              you think and work in, we can hold our sessions in English, online or in person in Isen, east of Munich.
+            </p>
+            <p className="copy">The first conversation is free of charge and without obligation.</p>
+            <Link className="text-link" href="/kontakt">
+              Get in touch
+            </Link>
           </div>
         </div>
       </section>

@@ -10,6 +10,10 @@ export const faqItems: FaqItem[] = [
     a: 'Beides ist möglich: online per Video oder nach Vereinbarung in meinem Coachingraum in Isen (Landkreis Erding). Auch eine Kombination aus beidem ist möglich.',
   },
   {
+    q: 'Ist ein Coaching auch auf Englisch möglich?',
+    a: 'Ja. Ich habe viele Jahre in internationalen Zusammenhängen gearbeitet und führe Coachings auf Wunsch auch auf Englisch, online oder vor Ort in Isen. Sie können mir Ihre Anfrage gern direkt auf Englisch schreiben.',
+  },
+  {
     q: 'Wie läuft das Erstgespräch ab?',
     a: 'Sie schildern Ihre Situation, ich stelle Fragen, und wir klären gemeinsam, worum es im Kern geht und ob eine Zusammenarbeit sinnvoll ist. Das Gespräch findet telefonisch oder per Video statt und verpflichtet Sie zu nichts.',
   },
