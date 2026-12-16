@@ -1052,3 +1052,20 @@ a.contact-way:hover { border-color: var(--green-900); }
 
 /* Kontakt: Formular mittig zur längeren Textspalte */
 @media (min-width: 861px) { .contact-grid { align-items: center; } }
+
+/* Impulse: Teaser vor dem Kontaktblock und eigene Seite */
+.impuls-teaser { background: var(--sand-100); border-top: 1px solid var(--line); }
+.impuls-teaser .copy { margin: 0 0 18px; }
+.impuls-book-hint { margin: 0 0 18px; color: var(--ink-soft); font-size: 14px; font-style: italic; }
+.impuls-article { background: var(--paper); }
+.impuls-article.is-alt { background: var(--ivory); }
+.impuls-article + .impuls-article { border-top: 1px solid var(--line); }
+.impuls-body { max-width: 720px; }
+.impuls-body h2 { margin-bottom: 22px; }
+.impuls-body .copy { margin: 0 0 18px; }
+.impuls-questions { display: grid; gap: 10px; margin: 4px 0 24px; padding: 0; list-style: none; }
+.impuls-questions li { padding: 14px 18px; border-left: 3px solid var(--gold-500); border-radius: 0 12px 12px 0; background: var(--gold-100); font-size: 16.5px; line-height: 1.55; }
+.impuls-book { background: var(--ivory); border-top: 1px solid var(--line); }
+.book-note { padding: clamp(26px, 4vw, 42px); border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(125deg, var(--paper), var(--gold-100)); }
+.book-note .copy { margin: 0; }
+.impuls-article { scroll-margin-top: var(--header); }

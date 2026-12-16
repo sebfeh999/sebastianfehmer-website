@@ -4,6 +4,7 @@ import Link from 'next/link';
 import StillDivider from '@/components/StillDivider';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
+import ImpulsTeaser from '@/components/ImpulsTeaser';
 import torbogen from '@/public/images/torbogen.jpg';
 import raum from '@/public/images/coachingraum.jpg';
 import buchenbogen from '@/public/images/buchenbogen.jpg';
@@ -145,6 +146,8 @@ export default function Page() {
           </div>
         </div>
       </section>
+
+      <ImpulsTeaser slug="verantwortung" bookHint />
 
       <section className="section why-section" id="english" lang="en">
         <div className="shell why-grid">

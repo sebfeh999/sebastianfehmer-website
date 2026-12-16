@@ -4,6 +4,7 @@ import Link from 'next/link';
 import StillDivider from '@/components/StillDivider';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
+import ImpulsTeaser from '@/components/ImpulsTeaser';
 import WirktSteps, { type Step } from '@/components/WirktSteps';
 import banksitzen from '@/public/images/banksitzen.jpg';
 import weg from '@/public/images/weg.jpg';
@@ -152,6 +153,8 @@ export default function Page() {
           </figure>
         </div>
       </section>
+
+      <ImpulsTeaser slug="das-schnelle-ja" />
 
       <ContactCta
         title="Welcher Einstieg passt zu Ihrer Situation?"

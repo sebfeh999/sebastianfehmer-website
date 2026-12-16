@@ -4,6 +4,7 @@ import Link from 'next/link';
 import StillDivider from '@/components/StillDivider';
 import PageHero from '@/components/PageHero';
 import ContactCta from '@/components/ContactCta';
+import ImpulsTeaser from '@/components/ImpulsTeaser';
 import WirktSteps, { type Step } from '@/components/WirktSteps';
 import gespraech from '@/public/images/gespraech-augenhoehe.jpg';
 import bruecke from '@/public/images/bruecke.jpg';
@@ -138,6 +139,8 @@ export default function Page() {
           </div>
         </div>
       </section>
+
+      <ImpulsTeaser slug="grenze-als-teamthema" />
 
       <ContactCta
         title="Vertrauliches Vorgespräch"
