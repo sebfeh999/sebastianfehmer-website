@@ -28,6 +28,7 @@ export default function Footer() {
           <Link href="/fuer-fuehrung-organisation">Für Führung & Organisation</Link>
           <Link href="/ueber-mich">Über mich</Link>
           <Link href="/arbeitsweise">Arbeitsweise</Link>
+          <Link href="/impulse">Impulse</Link>
           <Link href="/kontakt">Kontakt</Link>
         </div>
       </div>
