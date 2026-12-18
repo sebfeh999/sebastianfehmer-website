@@ -41,6 +41,7 @@ export default function Page() {
         image={weg}
         still
         stillPosition="70% 70%"
+        stillPositionMobile="85% 70%"
         imageAlt="Waldweg, der ins Abendlicht führt"
         primary={{ href: '/kontakt', label: 'Erstgespräch anfragen' }}
         secondary={{ href: '#angebote', label: 'Angebote ansehen' }}

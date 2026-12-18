@@ -26,6 +26,7 @@ export default function Page() {
         image={steinturm}
         imageAlt="Gestapelte Steine im ruhigen Abendlicht"
         still
+        stillPositionMobile="20% 60%"
       />
 
       {impulse.map((i, n) => (

@@ -205,7 +205,7 @@ export default function Home() {
       </section>
 
       <section className="quote-section quote-still">
-        <StillBackground image={steinturm} position="30% 70%" />
+        <StillBackground image={steinturm} position="30% 70%" mobilePosition="20% 70%" />
         <div className="shell">
           <p className="quote">Nicht die schnelle Antwort steht im Mittelpunkt, sondern ein genaueres gemeinsames Hinschauen.</p>
         </div>

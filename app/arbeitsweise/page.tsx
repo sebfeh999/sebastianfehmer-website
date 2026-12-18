@@ -41,6 +41,7 @@ export default function Page() {
         imageAlt="Stiller See vor gestaffelten Hügeln im Abendlicht"
         still
         stillPosition="60% 50%"
+        stillPositionMobile="78% 50%"
         primary={{ href: '/kontakt', label: 'Anliegen besprechen' }}
         secondary={{ href: '#methoden', label: 'Methodenauswahl' }}
       />
@@ -89,7 +90,7 @@ export default function Page() {
       </section>
 
       <section className="quote-section quote-still">
-        <StillBackground image={steinturm} position="30% 70%" />
+        <StillBackground image={steinturm} position="30% 70%" mobilePosition="20% 70%" />
         <div className="shell">
           <p className="quote">Genau hinschauen. Zusammenhänge verstehen. Veränderung stimmig gestalten.</p>
         </div>
