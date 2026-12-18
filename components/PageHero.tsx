@@ -16,15 +16,16 @@ type Props = {
   /** Bild ruht vollflächig im Hintergrund, Text läuft darüber */
   still?: boolean;
   stillPosition?: string;
+  stillPositionMobile?: string;
   /** Eigenes Hintergrundbild; dann steht `image` als gerahmtes Foto rechts */
   stillImage?: StaticImageData;
 };
 
-export default function PageHero({ eyebrow, title, lead, copy, image, imageAlt, imagePortrait, primary, secondary, aside, still, stillPosition, stillImage }: Props) {
+export default function PageHero({ eyebrow, title, lead, copy, image, imageAlt, imagePortrait, primary, secondary, aside, still, stillPosition, stillPositionMobile, stillImage }: Props) {
   if (still && image) {
     return (
       <section className={`hero hero-still page-still${stillImage ? ' has-photo' : ''}`}>
-        <StillBackground image={stillImage ?? image} priority position={stillPosition} />
+        <StillBackground image={stillImage ?? image} priority position={stillPosition} mobilePosition={stillPositionMobile} />
         <div className="shell hero-grid">
           <div>
             <p className="eyebrow">{eyebrow}</p>

@@ -902,7 +902,7 @@ a.contact-way:hover { border-color: var(--green-900); }
 /* ---------- Runde 2: ruhendes Wassertropfen-Bild ---------- */
 .still-bg { position: absolute; inset: 0; z-index: 0; clip-path: inset(0); pointer-events: none; }
 .still-bg-img { position: fixed; inset: 0; }
-.still-bg-img img { object-fit: cover; object-position: 62% 60%; }
+.still-bg-img img { object-fit: cover; object-position: var(--pos, 62% 60%); }
 
 .hero.hero-still {
   display: flex; align-items: center;
@@ -940,7 +940,8 @@ a.contact-way:hover { border-color: var(--green-900); }
   .hero.hero-still::before {
     background: linear-gradient(180deg, rgba(46,55,54,.82) 0%, rgba(46,55,54,.72) 55%, rgba(46,55,54,.55) 100%);
   }
-  .still-bg-img img { object-position: 55% 62%; }
+  /* Handy hochkant: nur ein schmaler Streifen des Querformats ist sichtbar, daher eigener Ausschnitt */
+  .still-bg-img img { object-position: var(--pos-m, var(--pos, 51% 62%)); }
 }
 .why-section { background: var(--paper); border-block: 1px solid var(--line); }
 .why-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(36px, 6vw, 90px); align-items: start; }
@@ -948,7 +949,7 @@ a.contact-way:hover { border-color: var(--green-900); }
 @media (max-width: 860px) { .why-grid { grid-template-columns: 1fr; } }
 @media (min-width: 861px) {
   .hero-still .still-bg-img { left: 30%; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 30%); mask-image: linear-gradient(90deg, transparent 0%, #000 30%); }
-  .hero-still .still-bg-img img { object-position: 50% 60%; }
+  .hero-still .still-bg-img img { object-position: var(--pos, 50% 60%); }
   .hero.hero-still::before { background: linear-gradient(90deg, rgba(46,55,54,.55) 0%, rgba(46,55,54,.45) 45%, rgba(46,55,54,.08) 75%, rgba(46,55,54,0) 100%), linear-gradient(0deg, rgba(46,55,54,.45) 0%, rgba(46,55,54,0) 30%); }
 }
 .price-line { margin: 26px 0 0; padding: 18px 22px; border-left: 3px solid var(--gold-500); border-radius: 0 14px 14px 0; background: var(--gold-100); color: var(--ink-soft); font-size: 15.5px; line-height: 1.6; }
